@@ -382,9 +382,10 @@ function initPostOpInteractiveDemo() {
   renderScenario('chronic');
 }
 
-/* 4. Frequently Asked Questions (FAQ) Accordion */
+/* 4. Frequently Asked Questions (FAQ) Accordion + Show More Toggle */
 function initFaqAccordion() {
   const faqItems = document.querySelectorAll('.faq-item');
+  const faqToggleBtn = document.getElementById('faq-toggle-btn');
 
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
@@ -403,6 +404,18 @@ function initFaqAccordion() {
       });
     }
   });
+
+  if (faqToggleBtn) {
+    let expanded = false;
+    faqToggleBtn.addEventListener('click', () => {
+      expanded = !expanded;
+      document.querySelectorAll('.faq-item.faq-extra').forEach(item => {
+        item.classList.toggle('faq-extra-hidden', !expanded);
+      });
+      faqToggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      faqToggleBtn.textContent = expanded ? 'Show Fewer FAQs ↑' : 'Show All 8 FAQs ↓';
+    });
+  }
 }
 
 /* 5. B2B Consultation / Demo Booking Form */
@@ -622,8 +635,9 @@ function initHeroSimulator() {
     }
   }
 
-  // Manual Override: Click on tabs
-  tabs.forEach((tab, i) => {
+  // Manual Override: Click & Keyboard Navigation on tabs
+  const tabList = Array.from(tabs);
+  tabList.forEach((tab, i) => {
     tab.addEventListener('click', (e) => {
       e.preventDefault();
       setSlide(i);
@@ -633,9 +647,23 @@ function initHeroSimulator() {
         stopAutoRotate();
       }
     });
+
+    tab.addEventListener('keydown', (e) => {
+      let nextIdx = -1;
+      if (e.key === 'ArrowRight') nextIdx = (i + 1) % tabList.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (i - 1 + tabList.length) % tabList.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = tabList.length - 1;
+
+      if (nextIdx !== -1) {
+        e.preventDefault();
+        tabList[nextIdx].focus();
+        setSlide(nextIdx);
+      }
+    });
   });
 
-  // Pause on Hover
+  // Pause on Hover & Keyboard Focus
   container.addEventListener('mouseenter', () => {
     isHovered = true;
     stopAutoRotate();
@@ -644,6 +672,18 @@ function initHeroSimulator() {
   container.addEventListener('mouseleave', () => {
     isHovered = false;
     startAutoRotate();
+  });
+
+  container.addEventListener('focusin', () => {
+    isHovered = true;
+    stopAutoRotate();
+  });
+
+  container.addEventListener('focusout', (e) => {
+    if (!container.contains(e.relatedTarget)) {
+      isHovered = false;
+      startAutoRotate();
+    }
   });
 
   // Start initial rotation cycle

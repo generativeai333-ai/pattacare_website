@@ -234,6 +234,8 @@ section[id] {
   background-color: var(--color-surface-subtle);
   color: var(--color-text-secondary);
   border: 1px solid var(--color-border);
+  max-width: 100%;
+  line-height: 1.35;
   transition: all var(--duration-normal) var(--ease-apple);
 }
 
@@ -740,6 +742,8 @@ section[id] {
   align-items: flex-start;
   text-align: left;
   gap: 1.25rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .hero-title {
@@ -874,6 +878,7 @@ section[id] {
 /* Right Column: Minimalist Clinical Cockpit Card */
 .hero-cockpit-col {
   width: 100%;
+  min-width: 0;
 }
 
 .cockpit-card {
@@ -4822,4 +4827,199 @@ html, body {
 @keyframes spin {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
+}
+
+/* UI/UX Polish: Focus Rings, Device Photos & FAQ Toggle */
+.use-case-tab-pill:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.cockpit-demo-link:focus-visible,
+.faq-toggle-btn:focus-visible {
+  outline: 2px solid var(--brand-teal-600);
+  outline-offset: 2px;
+}
+
+.cockpit-demo-link {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.device-card-media {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #F1F5F9;
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.device-card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Cohesive Device Studio SVG Stage */
+.device-card-svg-stage {
+  width: 100%;
+  height: 108px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #F8FAFC 0%, #F0F8FA 100%);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  padding: 0.35rem;
+}
+
+.device-card-svg-stage svg {
+  width: 100%;
+  max-width: 180px;
+  height: 92px;
+}
+
+/* Connected 4-Step Loop Arrows */
+@media (min-width: 1024px) {
+  .daily-loop-connected .loop-step-card:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -1.15rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--color-teal);
+    z-index: 2;
+  }
+}
+
+/* Dark Clinical Teal Contrast Anchor (#security-architecture) */
+.security-dark-anchor {
+  background: linear-gradient(180deg, #09252D 0%, #0C3B47 100%) !important;
+  color: #F8FAFC;
+  border-top: 1px solid rgba(94, 234, 212, 0.2);
+  border-bottom: 1px solid rgba(94, 234, 212, 0.2);
+}
+
+.security-dark-anchor .section-title {
+  color: #FFFFFF;
+}
+
+.security-dark-anchor .section-header p {
+  color: #CBE8F0;
+}
+
+.security-dark-anchor .badge-chip.teal {
+  background: rgba(94, 234, 212, 0.14);
+  color: #5EEAD4;
+  border-color: rgba(94, 234, 212, 0.32);
+}
+
+.security-arch-diagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin: 0 auto 2.25rem;
+  padding: 1rem 1.25rem;
+  background: rgba(9, 28, 34, 0.55);
+  border: 1px solid rgba(188, 225, 234, 0.2);
+  border-radius: var(--radius-lg);
+  max-width: 940px;
+}
+
+.arch-node {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.75rem 1.15rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(188, 225, 234, 0.22);
+  text-align: center;
+}
+
+.arch-node.core {
+  background: rgba(20, 184, 166, 0.16);
+  border-color: rgba(94, 234, 212, 0.45);
+}
+
+.arch-tier {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #5EEAD4;
+}
+
+.arch-node strong {
+  font-size: 0.88rem;
+  color: #FFFFFF;
+}
+
+.arch-arrow {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #5EEAD4;
+}
+
+.security-dark-anchor .security-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(188, 225, 234, 0.18);
+  color: #F8FAFC;
+}
+
+.security-dark-anchor .security-card h4 {
+  color: #FFFFFF;
+}
+
+.security-dark-anchor .security-card p {
+  color: #CBE8F0;
+}
+
+.security-dark-anchor .security-icon-box {
+  background: rgba(94, 234, 212, 0.14);
+  color: #5EEAD4;
+}
+
+.faq-item.faq-extra-hidden {
+  display: none;
+}
+
+.faq-toggle-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.faq-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background: #FFFFFF;
+  color: var(--brand-teal-700);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-apple);
+}
+
+.faq-toggle-btn:hover {
+  background: var(--brand-teal-50);
+  border-color: var(--brand-teal-200);
+}
+
+@media (max-width: 640px) {
+  .badge-chip {
+    font-size: 0.68rem;
+    padding: 0.32rem 0.75rem;
+    letter-spacing: 0.04em;
+  }
 }
