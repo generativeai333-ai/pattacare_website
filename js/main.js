@@ -243,15 +243,15 @@ function initPostOpInteractiveDemo() {
   const scenarios = {
     'chronic': {
       messages: [
-        { sender: 'bot', text: 'Good morning, Mr. David Chen. Morning cellular BP reading recorded: 158/98 mmHg. This is elevated above your 135/85 target. Are you experiencing any headaches or blurred vision?' },
+        { sender: 'bot', text: 'Good morning, Mr. Arvind Rao. Morning cellular BP reading recorded: 158/98 mmHg. This is elevated above your 135/85 target. Are you experiencing any headaches or blurred vision?' },
         { sender: 'patient', text: 'Mild headache since waking up. Forgot to take my Amlodipine dose yesterday evening.' },
-        { sender: 'bot', text: '⚠️ Alert logged. Please take your prescribed morning dose now and rest quietly. Dr. Rao’s cardiology nurse coordinator has been alerted for medication titration review.', isAlert: true }
+        { sender: 'bot', text: '⚠️ Alert logged. Please take your prescribed morning dose now and rest quietly. Dr. Raghavan’s cardiology nurse coordinator has been alerted for medication titration review.', isAlert: true }
       ],
       triage: {
         bannerClass: 'observation',
         label: 'STATUS: CHRONIC HYPERTENSION — MEDICATION TITRATION',
         indicator: '▲ Titration Review Queued',
-        patient: 'David Chen • Age 62 • Essential Hypertension & Dyslipidemia',
+        patient: 'Arvind Rao • Age 62 • Essential Hypertension & Dyslipidemia',
         timeline: 'Week 8 Chronic Care Cohort',
         pain: 'Mild cephalalgia (Headache) noted',
         mobility: 'Ambulatory • No chest discomfort or shortness of breath',
@@ -262,15 +262,15 @@ function initPostOpInteractiveDemo() {
     },
     'postop': {
       messages: [
-        { sender: 'bot', text: 'Good morning, Mrs. Vance! 🌅 It is Post-Op Day 4 for your Total Knee Replacement. How is your surgical incision looking today, and what is your current pain level from 0 to 10?' },
+        { sender: 'bot', text: 'Good morning, Mrs. Meera Krishnan! 🌅 It is Post-Op Day 4 for your Total Knee Replacement. How is your surgical incision looking today, and what is your current pain level from 0 to 10?' },
         { sender: 'patient', text: 'Incision is clean and dry with no redness. Pain is around 2/10 after gentle physiotherapy.' },
-        { sender: 'bot', text: '✅ Excellent recovery milestone! Pain score 2/10 and mobility are on track. Dr. Mitchell’s surgical team has been updated. Structured SBAR summary synced to hospital EHR.', isData: true }
+        { sender: 'bot', text: '✅ Excellent recovery milestone! Pain score 2/10 and mobility are on track. Dr. Suresh’s surgical team has been updated. Structured SBAR summary synced to hospital HIS.', isData: true }
       ],
       triage: {
         bannerClass: 'on-track',
         label: 'STATUS: SURGICAL RECOVERY — ON TRACK',
         indicator: '● Milestone Met',
-        patient: 'Eleanor Vance • Total Knee Arthroplasty (TKA)',
+        patient: 'Meera Krishnan • Total Knee Arthroplasty (TKA)',
         timeline: 'Post-Op Day 4 (POD 4)',
         pain: '2 / 10 (Controlled with oral analgesia)',
         mobility: 'Incision clean & dry • Physiotherapy exercises completed',
@@ -281,21 +281,21 @@ function initPostOpInteractiveDemo() {
     },
     'adherence': {
       messages: [
-        { sender: 'bot', text: 'Hello, Mrs. Sarah Jenkins. 💊 Reminder: Evening Metformin (500mg) & Atorvastatin (20mg). Smart pill box has not registered an opening. Have you taken your medication?' },
+        { sender: 'bot', text: 'Hello, Mrs. Kavita Nair. 💊 Reminder: Evening Metformin (500mg) & Atorvastatin (20mg). Smart pill box has not registered an opening. Have you taken your medication?' },
         { sender: 'patient', text: 'Just took it right now! Also noticed I only have 3 days of Metformin strips left.' },
-        { sender: 'bot', text: '✅ Dose confirmed and logged! We have initiated your 30-day Metformin auto-refill request with Apollo Pharmacy. Delivery estimated by tomorrow afternoon.', isData: true }
+        { sender: 'bot', text: '✅ Dose confirmed and logged! We have initiated your 30-day Metformin auto-refill request with the Hospital Outpatient Pharmacy. Delivery estimated by tomorrow afternoon.', isData: true }
       ],
       triage: {
         bannerClass: 'on-track',
         label: 'STATUS: MEDICATION ADHERENCE — DOSE CONFIRMED & REFILL QUEUED',
         indicator: '● Refill Automated',
-        patient: 'Sarah Jenkins • Type 2 Diabetes & Cardiovascular Risk',
+        patient: 'Kavita Nair • Type 2 Diabetes & Cardiovascular Risk',
         timeline: 'Month 4 Adherence Program',
         pain: 'Nil • Patient feeling energetic',
         mobility: 'Normal active routine',
         vitals: 'CGM Time-In-Range: 86% • Fasting Glucose: 112 mg/dL',
         actionTitle: 'Care Coordinator Summary:',
-        actionText: '96% monthly adherence compliance. Auto-refill order #PC-9842 transmitted to pharmacy partner. No nurse callback needed.'
+        actionText: '96% monthly adherence compliance. Auto-refill order #PC-9842 transmitted to outpatient pharmacy. No nurse callback needed.'
       }
     }
   };
