@@ -603,11 +603,11 @@ function initHeroSimulator() {
     },
     {
       tag: 'HOSPITAL@HOME VIRTUAL WARD • CLINICAL USE CASE',
-      status: 'AVAILABLE ON REQUEST'
+      status: 'ROADMAP'
     },
     {
       tag: 'CHRONIC DISEASE TITRATION • CLINICAL USE CASE',
-      status: 'AVAILABLE ON REQUEST'
+      status: 'ROADMAP'
     }
   ];
 

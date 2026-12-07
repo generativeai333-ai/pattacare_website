@@ -55,7 +55,7 @@
       "@id": "https://pattacare.com/#website",
       "url": "https://pattacare.com/",
       "name": "PattaCare",
-      "description": "Enterprise Remote Patient Monitoring (RPM) Platform via WhatsApp & Connected Devices",
+      "description": "Post-discharge surgical recovery monitoring platform via daily WhatsApp check-ins",
       "publisher": {
         "@id": "https://pattacare.com/#organization"
       },
@@ -76,7 +76,7 @@
         "Post-operative recovery continuity and 30-day surgical trajectory tracking",
         "Smart pillbox medication adherence capture and predictive auto-refills",
         "Continuous NEWS2 score early deterioration surveillance",
-        "Device-agnostic ingestion via Cellular, BLE, and Connected Sensors",
+        "Planned: device-agnostic ingestion via Cellular, BLE, and Connected Sensors (roadmap)",
         "Zero-friction conversational check-ins via official WhatsApp",
         "HL7 FHIR R4 data model; ABDM/ABHA integration in development",
         "Data is encrypted in transit over HTTPS and hosted in India.",
@@ -247,10 +247,10 @@
         },
         {
           "@type": "Question",
-          "name": "Which medical devices and telemetry hardware can be connected to PattaCare?",
+          "name": "Which medical devices are planned for PattaCare?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PattaCare provides device-agnostic ingestion supporting cellular and Bluetooth (BLE) blood pressure cuffs, glucometers and continuous glucose monitors (CGM), pulse oximeters, smart weight scales, peak flow meters, digital thermometers, and smart pillboxes. Readings normalize into HL7 FHIR Observation standards."
+            "text": "Connected device support (cellular and Bluetooth blood pressure cuffs, glucometers, pulse oximeters, smart scales, and smart pillboxes) is on our roadmap, normalizing readings to HL7 FHIR Observation standards. Today PattaCare runs on daily WhatsApp check-ins."
           }
         },
         {
@@ -521,10 +521,10 @@
                 <div class="use-case-media">
                   <img src="images/usecase-hosp-home.jpg" alt="Patient resting at home with a wireless pulse oximeter and cellular hub." class="use-case-img" loading="lazy" width="600" height="380">
                   <div class="use-case-gradient-overlay"></div>
-                  <span class="use-case-badge alert">Available on request / roadmap</span>
+                  <span class="use-case-badge alert">Roadmap</span>
                 </div>
                 <div class="use-case-info">
-                  <div class="use-case-category">AVAILABLE ON REQUEST / ROADMAP • VIRTUAL WARD</div>
+                  <div class="use-case-category">ROADMAP • VIRTUAL WARD</div>
                   <h3 class="use-case-title">Free up beds without losing clinical oversight</h3>
                   <p class="use-case-desc">Move suitable step-down patients home with connected vital-sign monitoring and early-warning scoring, so your ward team stays in the loop.</p>
                   <ul class="use-case-points">
@@ -542,10 +542,10 @@
                 <div class="use-case-media">
                   <img src="images/usecase-chronic.jpg" alt="Patient at home measuring blood pressure with a digital cuff beside a glucometer." class="use-case-img" loading="lazy" width="600" height="380">
                   <div class="use-case-gradient-overlay"></div>
-                  <span class="use-case-badge">Available on request / roadmap</span>
+                  <span class="use-case-badge">Roadmap</span>
                 </div>
                 <div class="use-case-info">
-                  <div class="use-case-category">AVAILABLE ON REQUEST / ROADMAP • CHRONIC CARE</div>
+                  <div class="use-case-category">ROADMAP • CHRONIC CARE</div>
                   <h3 class="use-case-title">Keep hypertension and diabetes patients in range, between visits</h3>
                   <p class="use-case-desc">Long-term vitals reach your clinicians continuously, so medication changes can be based on data rather than the next appointment.</p>
                   <ul class="use-case-points">
@@ -1173,6 +1173,10 @@
               </li>
               <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
                 <span style="color: #145B6B; font-weight: 700;">➔</span>
+                <span><strong>Connected Device Telemetry (4G/BLE):</strong> Planned support for cellular BP cuffs, glucometers, pulse oximeters, scales, and smart pillboxes.</span>
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
+                <span style="color: #145B6B; font-weight: 700;">➔</span>
                 <span><strong>Guardrailed Voice AI &amp; FHIR MCP Core:</strong> Multilingual voice check-ins &amp; scoped clinical tools.</span>
               </li>
             </ul>
@@ -1266,7 +1270,7 @@
             <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p><strong>Post-discharge remote patient monitoring (RPM) is the continuous, home-based tracking of a patient's vital signs and recovery symptoms after leaving the hospital to catch complications early and prevent 30-day readmissions.</strong> PattaCare automates this for hospital surgical departments and healthcare networks worldwide using conversational WhatsApp daily triage check-ins, plug-and-play cellular 4G medical devices, and automated SBAR surgical notes.</p>
+            <p><strong>Post-discharge remote patient monitoring (RPM) is the continuous, home-based tracking of a patient's vital signs and recovery symptoms after leaving the hospital to catch complications early and prevent 30-day readmissions.</strong> PattaCare automates this for hospital surgical departments using daily WhatsApp check-ins, rule-based triage, and surgeon-reviewed SBAR notes (with connected cellular devices on our roadmap).</p>
           </div>
         </div>
 
@@ -1328,11 +1332,11 @@
         <!-- FAQ Item 7 -->
         <div class="faq-item faq-extra faq-extra-hidden">
           <button class="faq-question" aria-expanded="false">
-            <span>Which medical devices and telemetry hardware can be connected to PattaCare?</span>
+            <span>Which medical devices are planned for PattaCare?</span>
             <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p><strong>PattaCare provides device-agnostic ingestion supporting cellular 4G and Bluetooth (BLE) blood pressure cuffs, continuous glucose monitors (CGM), pulse oximeters, smart scales, thermometers, and smart pillboxes.</strong> All vital sign readings normalize into HL7 FHIR Observation standards.</p>
+            <p><strong>Connected device support (cellular 4G and Bluetooth blood pressure cuffs, glucometers, pulse oximeters, smart scales, and smart pillboxes) is on our roadmap, normalizing readings to HL7 FHIR Observation standards.</strong> Today PattaCare runs on daily WhatsApp check-ins.</p>
           </div>
         </div>
 
@@ -1786,8 +1790,9 @@
     <div class="container">
       <div class="section-header">
         <div class="badge-chip teal">DEVICE-AGNOSTIC TELEMETRY</div>
-        <h2 class="section-title">Cellular 4G &amp; Connected Medical Telemetry Devices for Remote Patient Monitoring</h2>
-        <p>PattaCare ingests telemetry from leading medical hardware manufacturers via Cellular (4G/LTE), Bluetooth Low Energy (BLE), Wi-Fi, and contactless radar. Universal normalization ensures every vital sign maps to HL7 FHIR Observation standards. Connected medical hardware is available on request.</p>
+        <h2 class="section-title">Connected device support (roadmap)</h2>
+        <p style="font-weight: 600; color: var(--color-text-primary); margin-bottom: 0.75rem;">Today PattaCare runs on daily WhatsApp check-ins. Connected devices are planned for a future release.</p>
+        <p>PattaCare is designing device-agnostic ingestion across Cellular (4G/LTE), Bluetooth Low Energy (BLE), Wi-Fi, and contactless radar, mapping vital signs to HL7 FHIR Observation standards. Connected device support is on our roadmap.</p>
       </div>
 
       <!-- Prominent Reassurance Banner across the top -->
@@ -1801,12 +1806,12 @@
         <div class="reassurance-text-col">
           <span class="reassurance-badge">ZERO PATIENT IT SETUP</span>
           <p class="reassurance-banner-text">
-            <strong>Cellular devices (available on request) transmit out-of-the-box with pre-configured SIMs.</strong> No Wi-Fi passwords, Bluetooth pairing, or smartphone apps required.
+            <strong>Planned: cellular devices that transmit out of the box with pre-configured SIMs.</strong> No Wi-Fi passwords, Bluetooth pairing, or smartphone apps required.
           </p>
         </div>
         <div class="reassurance-stat-pill">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Pre-provisioned &amp; ready to use</span>
+          <span>Planned: pre-provisioned devices</span>
         </div>
       </div>
 
@@ -2139,7 +2144,7 @@
 
       <div class="drawer-footer">
         <a href="#demo-form" class="btn btn-primary btn-block drawer-demo-btn" id="drawer-request-sample">
-          <span>Request Hardware Evaluation Kit</span>
+          <span>Join device waitlist</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
       </div>
