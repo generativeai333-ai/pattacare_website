@@ -1782,11 +1782,11 @@
 
       <!-- Interactive Device Category Filter Bar -->
       <div class="device-filter-bar" role="toolbar" aria-label="Device Ecosystem Filters">
-        <button class="device-filter-btn active" data-filter="all">All Devices (6)</button>
-        <button class="device-filter-btn" data-filter="cellular">📡 Cellular (4G/LTE)</button>
-        <button class="device-filter-btn" data-filter="contactless">🛏️ Contactless BCG</button>
-        <button class="device-filter-btn" data-filter="ble-cloud">☁️ BLE &amp; Cloud API</button>
-        <button class="device-filter-btn" data-filter="dispenser">💊 Smart Dispensers</button>
+        <button type="button" class="device-filter-btn active" data-filter="all">All Devices (6)</button>
+        <button type="button" class="device-filter-btn" data-filter="cellular"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align: -2px; margin-right: 4px;"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/></svg>Cellular (4G/LTE)</button>
+        <button type="button" class="device-filter-btn" data-filter="contactless"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align: -2px; margin-right: 4px;"><path d="M2 12h20"/><path d="M2 18h20"/><path d="M5 12V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/></svg>Contactless BCG</button>
+        <button type="button" class="device-filter-btn" data-filter="ble-cloud"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align: -2px; margin-right: 4px;"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>BLE &amp; Cloud API</button>
+        <button type="button" class="device-filter-btn" data-filter="dispenser"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align: -2px; margin-right: 4px;"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/><line x1="15" y1="4" x2="15" y2="20"/></svg>Smart Dispensers</button>
       </div>
 
       <!-- Compact Visual 3x2 Grid of Hardware Spec Cards -->
@@ -1794,7 +1794,7 @@
         <!-- Device 1: Contactless Bed Mat -->
         <div class="device-card featured-device" data-device-type="contactless">
           <div class="device-card-header">
-            <span class="device-featured-ribbon">★ Flagship Passive Telemetry</span>
+            <span class="device-featured-ribbon"><span aria-hidden="true">★</span> Flagship Passive Telemetry</span>
             <span class="device-tag contactless">Contactless Radar / BCG</span>
           </div>
           <div class="device-card-svg-stage" aria-hidden="true">
@@ -2015,10 +2015,17 @@
 
           <!-- Direct Clinical Contact & Office in Footer -->
           <div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.86rem;">
-            <div>✉️ <a href="mailto:hi@pattacare.com" style="color: #5EEAD4; text-decoration: none; font-weight: 600;">hi@pattacare.com</a></div>
-            <div style="color: #CBD5E1;">🇮🇳 India: <a href="tel:+919346317790" style="color: #CBD5E1; text-decoration: none;">+91 93463 17790</a> / <a href="tel:+917010642399" style="color: #CBD5E1; text-decoration: none;">+91 70106 42399</a></div>
-            <div style="color: #CBD5E1; font-size: 0.8rem; margin-top: 0.35rem; line-height: 1.4;">
-              📍 <span style="color: #CBD5E1;">HQ:</span> No. 472/7 Balaji Arcade, Ejipura, Koramangala 4th Block, Bengaluru, KA 560095
+            <div style="display: flex; align-items: center; gap: 0.45rem;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:hi@pattacare.com" style="color: #5EEAD4; text-decoration: none; font-weight: 600;">hi@pattacare.com</a>
+            </div>
+            <div style="color: #CBD5E1; display: flex; align-items: center; gap: 0.45rem;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>India: <a href="tel:+919346317790" style="color: #CBD5E1; text-decoration: none;">+91 93463 17790</a> / <a href="tel:+917010642399" style="color: #CBD5E1; text-decoration: none;">+91 70106 42399</a></span>
+            </div>
+            <div style="color: #CBD5E1; font-size: 0.8rem; margin-top: 0.35rem; line-height: 1.4; display: flex; align-items: flex-start; gap: 0.45rem;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span><span style="color: #CBD5E1;">HQ:</span> No. 472/7 Balaji Arcade, Ejipura, Koramangala 4th Block, Bengaluru, KA 560095</span>
             </div>
           </div>
         </div>
@@ -2082,7 +2089,9 @@
     <aside class="device-drawer-panel" id="device-drawer-panel">
       <div class="drawer-header">
         <div class="drawer-header-left">
-          <div class="drawer-icon-box" id="drawer-device-icon">🩺</div>
+          <div class="drawer-icon-box" id="drawer-device-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
           <div>
             <span class="drawer-category-tag" id="drawer-category-tag">Cellular 4G / LTE-M</span>
             <h3 class="drawer-title" id="drawer-device-title">Cellular 4G BP Cuff</h3>

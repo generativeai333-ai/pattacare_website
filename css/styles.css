@@ -2920,7 +2920,7 @@ input[type="range"]::-moz-range-thumb {
   padding-top: 2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   font-size: 0.82rem;
-  color: #94A3B8; /* WCAG AA large text: 3.4:1 on #0C3B47 */
+  color: #CBD5E1; /* WCAG AA: > 9:1 on #0C3B47 */
   flex-wrap: wrap;
   gap: 1.25rem;
 }
@@ -4880,5 +4880,33 @@ html, body {
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: #64748B;
+  }
+}
+
+/* Skip Link Focus & Visible Keyboard Focus Ring */
+.skip-to-content:focus {
+  left: 1rem !important;
+  top: 1rem !important;
+  border-radius: 6px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[role="tab"]:focus-visible {
+  outline: 3px solid #145B6B;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
