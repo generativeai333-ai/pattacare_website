@@ -205,6 +205,8 @@ export default async function handler(req, res) {
     'phone',
     'organization',
     'department',
+    'inquiryIntent',
+    'surgicalVolume',
     'website',
     '_hp',
     'turnstile_token',
@@ -257,6 +259,8 @@ export default async function handler(req, res) {
   const phone = sanitizeString(body.phone);
   const organization = sanitizeString(body.organization);
   const department = sanitizeString(body.department);
+  const inquiryIntent = sanitizeString(body.inquiryIntent);
+  const surgicalVolume = sanitizeString(body.surgicalVolume);
 
   // Name: required, 2-100 chars
   if (!name || name.length < 2 || name.length > 100) {
@@ -292,6 +296,20 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Target department must not exceed 100 characters.' });
   }
 
+  // Inquiry Intent: required allowlist
+  const allowedIntents = new Set(['See a demo', 'Apply for the 30-day pilot', 'Both']);
+  if (!allowedIntents.has(inquiryIntent)) {
+    console.log(JSON.stringify({ request_id: requestId, status: 400, error_type: 'VALIDATION_INTENT_INVALID' }));
+    return res.status(400).json({ error: 'Please select a valid request type.' });
+  }
+
+  // Surgical Volume: optional allowlist
+  const allowedVolumes = new Set(['<100', '100-300', '300+']);
+  if (body.surgicalVolume !== undefined && surgicalVolume !== '' && !allowedVolumes.has(surgicalVolume)) {
+    console.log(JSON.stringify({ request_id: requestId, status: 400, error_type: 'VALIDATION_VOLUME_INVALID' }));
+    return res.status(400).json({ error: 'Please select a valid monthly surgical volume.' });
+  }
+
   // 8. Resilient Dual-Write Pipeline
   const timestamp = new Date().toISOString();
   let sheetsSuccess = false;
@@ -314,7 +332,9 @@ export default async function handler(req, res) {
           email,
           phone: phone || 'N/A',
           organization,
-          department: department || 'General Surgery'
+          department: department || 'General Surgery',
+          inquiryIntent,
+          surgicalVolume: surgicalVolume || 'Not provided'
         };
 
         const sheetRes = await fetchWithTimeout(
@@ -370,6 +390,14 @@ export default async function handler(req, res) {
                 <td style="padding: 10px 0; color: #0F172A;">${escapeHtml(department || 'General Surgery')}</td>
               </tr>
               <tr style="border-top: 1px solid #F1F5F9;">
+                <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Request type:</td>
+                <td style="padding: 10px 0; color: #0F172A; font-weight: 600;">${escapeHtml(inquiryIntent)}</td>
+              </tr>
+              <tr style="border-top: 1px solid #F1F5F9;">
+                <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Monthly surgical volume (optional):</td>
+                <td style="padding: 10px 0; color: #0F172A;">${escapeHtml(surgicalVolume || 'Not provided')}</td>
+              </tr>
+              <tr style="border-top: 1px solid #F1F5F9;">
                 <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Mobile / WhatsApp:</td>
                 <td style="padding: 10px 0; color: #0F172A;">${escapeHtml(phone || 'Not provided')}</td>
               </tr>
@@ -389,7 +417,7 @@ export default async function handler(req, res) {
           </div>
         `;
 
-        const emailText = `New Hospital Demo Request:\n\nDoctor: ${name}\nEmail: ${email}\nHospital: ${organization}\nDepartment: ${department || 'General Surgery'}\nPhone: ${phone || 'Not provided'}\nTimestamp: ${timestamp}\nRequest ID: ${requestId}`;
+        const emailText = `New Hospital Demo Request:\n\nDoctor: ${name}\nEmail: ${email}\nHospital: ${organization}\nDepartment: ${department || 'General Surgery'}\nRequest type: ${inquiryIntent}\nMonthly surgical volume (optional): ${surgicalVolume || 'Not provided'}\nPhone: ${phone || 'Not provided'}\nTimestamp: ${timestamp}\nRequest ID: ${requestId}`;
 
         const emailRes = await fetchWithTimeout(
           'https://api.resend.com/emails',

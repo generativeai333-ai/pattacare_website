@@ -463,6 +463,8 @@ function initDemoForm() {
       const emailInput = document.getElementById('work-email');
       const orgInput = document.getElementById('organization-name');
       const deptInput = document.getElementById('specialty');
+      const intentInput = document.getElementById('inquiry-intent');
+      const volumeInput = document.getElementById('surgical-volume');
       const phoneInput = document.getElementById('phone-number');
       const honeypotInput = document.getElementById('website');
 
@@ -470,6 +472,8 @@ function initDemoForm() {
       const email = emailInput ? emailInput.value.trim() : '';
       const organization = orgInput ? orgInput.value.trim() : '';
       const department = deptInput ? deptInput.value : '';
+      const inquiryIntent = intentInput ? intentInput.value : '';
+      const surgicalVolume = volumeInput ? volumeInput.value : '';
       const phone = phoneInput ? phoneInput.value.trim() : '';
       const website = honeypotInput ? honeypotInput.value : '';
 
@@ -499,9 +503,13 @@ function initDemoForm() {
           email,
           organization,
           department: department || 'General Surgery',
+          inquiryIntent,
           phone,
           website
         };
+        if (surgicalVolume) {
+          payload.surgicalVolume = surgicalVolume;
+        }
 
         const res = await fetch('/api/leads', {
           method: 'POST',
