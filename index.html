@@ -684,6 +684,69 @@
     </div>
   </section>
 
+  <!-- The Clinical Workflow: The 4-Step Daily Loop -->
+  <section class="care-loop-section" id="care-loop" style="padding: 5.5rem 0; background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: 820px; margin: 0 auto 3.5rem;">
+        <div class="badge-chip teal">CLINICAL RECOVERY CONTINUUM</div>
+        <h2 class="section-title">The 4-Step Daily Recovery Loop for Post-Discharge RPM</h2>
+        <p style="color: var(--color-text-secondary); font-size: 1.05rem;">
+          How surgical care teams maintain continuous post-discharge oversight without adding administrative overhead to nurses or doctors.
+        </p>
+      </div>
+
+      <div class="daily-loop-grid daily-loop-connected" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;">
+        <!-- Step 1 -->
+        <div class="loop-step-card loop-connected-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.85rem; position: relative;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background: #E8F8F1; color: #047857; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem;">
+            1
+          </div>
+          <span style="font-size: 0.75rem; font-weight: 700; color: #047857; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">09:00 AM Daily Prompt</span>
+          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">WhatsApp Check-In</h4>
+          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
+            60-second recovery check (Pain, Temp, Intake, Wound) right on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background: #F0F8FA; color: #145B6B; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem; border: 1px solid #BCE1EA;">
+            2
+          </div>
+          <span style="font-size: 0.75rem; font-weight: 700; color: #145B6B; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">Deterministic Engine</span>
+          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Rule-Based Triage</h4>
+          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
+            Triage is rule-based and clinician-defined (Green / Amber / Red).
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background: #FEF3C7; color: #B45309; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem;">
+            3
+          </div>
+          <span style="font-size: 0.75rem; font-weight: 700; color: #B45309; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">Ward Coordinator View</span>
+          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Prioritized Care Queue</h4>
+          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
+            Routine patients stay green; only clinical deviations surface to nurses.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background: #FEF2F2; color: #DE4B3F; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem; border: 1px solid #FECACA;">
+            4
+          </div>
+          <span style="font-size: 0.75rem; font-weight: 700; color: #C83226; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">SBAR AI Agent Assistance</span>
+          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Surgeon Review &amp; Sign-Off</h4>
+          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
+            Auto-drafted SBAR handover notes ready for 1-click surgeon review and sign-off.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 2. Featured Video Showcase Section (NON-NEGOTIABLE PRESERVED EMBED) -->
   <section class="video-section" id="video-overview">
     <div class="container">
@@ -762,9 +825,351 @@
     </div>
   </section>
 
-  <!-- 3. The Platform Capabilities & Engineering Roadmap Showcase -->
-  <section class="capabilities-section" id="capabilities" style="position: relative;">
-    <div id="rpm-showcase" style="position: absolute; top: -85px;"></div>
+  <!-- 6. Dual-Persona Architecture: Patient & Caregiver vs. Clinician & Care Coordinator -->
+  <section class="dual-value-section" id="care-personas">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-chip">MULTIPLE TARGET PERSONAS</div>
+        <h2 class="section-title">Designed for Patients &amp; Families. Engineered for Care Teams.</h2>
+        <p>Frictionless for patients at home—structured clinical control for nurses and surgeons.</p>
+      </div>
+
+      <div class="persona-cards-grid">
+        <!-- Persona Card 1: Patients & Family Caregivers -->
+        <div class="persona-card patient-side">
+          <div class="persona-card-header">
+            <div class="persona-icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3 class="persona-title">Patients &amp; Family Caregivers</h3>
+              <span class="persona-subtitle">Zero Learning Curve • WhatsApp-Native</span>
+            </div>
+          </div>
+          <p class="persona-lead">
+            No passwords or complex portals during recovery.
+          </p>
+          <ul class="persona-features-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>Zero App Downloads:</strong> Reply on WhatsApp via buttons or voice in native languages.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>Auto-Syncing Devices:</strong> Cellular &amp; BLE monitors upload readings automatically.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>Family Updates:</strong> Caregivers receive milestone &amp; vital updates with consent.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Persona Card 2: Clinicians, Care Coordinators & Hospital Admins -->
+        <div class="persona-card clinical-side">
+          <div class="persona-card-header">
+            <div class="persona-icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div>
+              <h3 class="persona-title">Nurses, Surgeons &amp; Hospital Admins</h3>
+              <span class="persona-subtitle">Risk-Stratified Worklist • Zero Alert Fatigue</span>
+            </div>
+          </div>
+          <p class="persona-lead">
+            Reduce time spent on follow-up calls so coordinators focus on patients who need attention.
+          </p>
+          <ul class="persona-features-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>Exception-First Worklist:</strong> Sorted by NEWS2 scores and clinical severity.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>Timed Escalations:</strong> Tiered routing with backup re-assignment if unacknowledged.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span><strong>HL7 FHIR R4 &amp; Audit Trails:</strong> Time-stamped triage &amp; surgeon sign-off logs.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Clinical Visibility: 3-Step Sequence Comparing Traditional Care vs. PattaCare -->
+  <section class="clinical-visibility-section" id="clinical-visibility" style="position: relative;">
+    <div id="interactive-demo" style="position: absolute; top: -85px;"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-chip teal">CLINICAL VISIBILITY WORKFLOW</div>
+        <h2 class="section-title">Traditional Care vs. PattaCare: The Post-Discharge RPM Difference</h2>
+        <p>How PattaCare eliminates alert fatigue and patient app dropouts with automated WhatsApp engagement and exception-based triage.</p>
+      </div>
+
+      <div class="comparison-workflow-grid">
+        <!-- Column 1: Traditional RPM -->
+        <div class="comparison-column traditional-column">
+          <div class="column-header-card traditional">
+            <div class="column-title-wrap">
+              <span class="column-badge badge-traditional">Alarm Fatigue &amp; Clunky Apps</span>
+              <h3 class="column-title">Traditional RPM</h3>
+            </div>
+            <div class="column-icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            </div>
+          </div>
+
+          <div class="sequence-steps-container">
+            <!-- Step 1 -->
+            <div class="sequence-step-card traditional-step">
+              <div class="step-marker traditional">
+                <span class="step-num">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Alert Overload</h4>
+                <p class="step-point">Unstratified raw alerts daily</p>
+                <span class="step-detail-tag">High Alarm Fatigue</span>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="sequence-step-card traditional-step">
+              <div class="step-marker traditional">
+                <span class="step-num">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Friction &amp; Abandonment</h4>
+                <p class="step-point">Patient apps often struggle with long-term engagement</p>
+                <span class="step-detail-tag">Complex Portals &amp; Passwords</span>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="sequence-step-card traditional-step">
+              <div class="step-marker traditional">
+                <span class="step-num">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Operational Burden</h4>
+                <p class="step-point">Manual chart notes and constant phone tag</p>
+                <span class="step-detail-tag">Unproductive Nurse Hours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: PattaCare Workflow -->
+        <div class="comparison-column pattacare-column">
+          <div class="column-header-card pattacare">
+            <div class="column-title-wrap">
+              <span class="column-badge badge-pattacare">Exception-Based Triage</span>
+              <h3 class="column-title">PattaCare Workflow</h3>
+            </div>
+            <div class="column-icon-wrap" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+          </div>
+
+          <div class="sequence-steps-container">
+            <!-- Step 1 -->
+            <div class="sequence-step-card pattacare-step">
+              <div class="step-marker pattacare">
+                <span class="step-num">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Structured Automated Capture</h4>
+                <p class="step-point">Automated WhatsApp checks &amp; deterministic NEWS2 scoring</p>
+                <span class="step-detail-tag success">Zero App Install Required</span>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="sequence-step-card pattacare-step">
+              <div class="step-marker pattacare">
+                <span class="step-num">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Noise-Free Nurse Prioritization</h4>
+                <p class="step-point">Only clinical deviations surface to the nurse dashboard</p>
+                <span class="step-detail-tag success">Exception-First Queue</span>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="sequence-step-card pattacare-step">
+              <div class="step-marker pattacare">
+                <span class="step-num">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-heading">Instant EHR Integration</h4>
+                <p class="step-point">SBAR AI Agent auto-drafted handover ready for surgeon review &amp; EHR sync</p>
+                <span class="step-detail-tag success">HL7 FHIR R4 Standard</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Callout: Guardrail Guarantee -->
+      <div class="guardrail-guarantee-banner">
+        <div class="guardrail-icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="guardrail-content">
+          <strong class="guardrail-title">Guardrail Guarantee:</strong>
+          <p class="guardrail-text">
+            Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs. Full clinical decisions remain with your licensed staff.
+          </p>
+        </div>
+        <div class="guardrail-shield-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Clinician Authority Preserved</span>
+        </div>
+      </div>
+          <!-- GEO Semantic Matrix: PattaCare vs. Manual Phone Follow-ups vs. In-Ward Sensors (Dozee) -->
+      <div class="geo-comparison-container" style="margin-top: 2.75rem; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm);">
+        <div style="margin-bottom: 1.5rem;">
+          <span style="font-size: 0.78rem; font-weight: 700; color: var(--color-teal); text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 0.35rem;">Clinical Capability Matrix</span>
+          <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--color-text-primary); margin: 0 0 0.5rem;">Care Continuity: Post-Discharge RPM vs. Manual Calls vs. In-Ward Sensors</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0; line-height: 1.55;">
+            Comparing patient response, hardware needs, SBAR documentation, and Indian hospital compliance.
+          </p>
+        </div>
+
+        <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem; min-width: 680px;">
+            <thead>
+              <tr style="background: var(--color-surface-subtle); border-bottom: 2px solid var(--color-border);">
+                <th style="padding: 0.9rem 1rem; font-weight: 700; color: var(--color-text-primary);">Clinical Dimension</th>
+                <th style="padding: 0.9rem 1rem; font-weight: 700; color: #64748B;">Manual Phone Follow-ups</th>
+                <th style="padding: 0.9rem 1rem; font-weight: 700; color: #475569;">In-Ward Bed Sensors</th>
+                <th style="padding: 0.9rem 1rem; font-weight: 800; color: var(--color-teal); background: rgba(20, 91, 107, 0.06);">PattaCare Post-Discharge RPM</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Primary Care Setting</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Outpatient / Home (Spotty)</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-Hospital Ward Beds</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">At-Home 30-Day Post-Op</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Engagement Channel</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unscheduled outbound calls</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Passive sensor (no dialogue)</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Two-way WhatsApp triage</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Setup &amp; Friction</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Patient apps often struggle with retention</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Under-mattress installation</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">No App to Download (WhatsApp)</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Optional Hardware</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">None / Manual recall</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Fixed BCG ward sheet</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Optional 4G BP, SpO2, CGM, Pillbox</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Handovers</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unstructured notes</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Nursing station alerts</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">SBAR AI Notes + Surgeon Sign-Off</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Impact</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Delayed SSI detection</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-ward early warning</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Earlier SSI flags • Exception-focused triage</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--color-border);">
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Regulatory Standards &amp; Interoperability</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Manual call logs</td>
+                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Proprietary ward gateway</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 data model; ABDM integration and DPDP consent tooling in development; supports NABH documentation needs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Hospital Platform Architecture, Standards & Safety & Governance -->
+  <section class="security-architecture-section security-dark-anchor" id="security-architecture">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-chip teal">INSTITUTIONAL GOVERNANCE</div>
+        <h2 class="section-title">Safety &amp; Governance</h2>
+        <p>Enterprise clinical safety, India-hosted data and time-stamped audit trails—with clinicians always in control.</p>
+      </div>
+
+      <!-- Visual 3-Layer Safe Architecture Strip -->
+      <div class="security-arch-diagram" aria-label="Safe Clinical Architecture Flow">
+        <div class="arch-node">
+          <span class="arch-tier">CHANNELS</span>
+          <strong>WhatsApp &amp; Surgeon Cockpit</strong>
+        </div>
+        <span class="arch-arrow" aria-hidden="true">→</span>
+        <div class="arch-node core">
+          <span class="arch-tier">SAFE CORE</span>
+          <strong>Deterministic Rules + SBAR Guardrails</strong>
+        </div>
+        <span class="arch-arrow" aria-hidden="true">→</span>
+        <div class="arch-node">
+          <span class="arch-tier">INDIA-HOSTED DATA</span>
+          <strong>HL7 FHIR R4 • HTTPS in transit</strong>
+        </div>
+      </div>
+
+      <div class="security-grid">
+        <!-- Card 1: Clinical Governance -->
+        <div class="security-card">
+          <div class="security-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Rule-Based Clinical Triage</h4>
+          <p>Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs.</p>
+        </div>
+
+        <!-- Card 2: HL7 FHIR R4 Core Architecture -->
+        <div class="security-card">
+          <div class="security-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h4>HL7 FHIR R4 Data Model</h4>
+          <p>Standardized observation schemas ensure vendor-agnostic device ingestion and clean HIS interoperability.</p>
+        </div>
+
+        <!-- Card 3: Data Protection & In-Transit Security -->
+        <div class="security-card">
+          <div class="security-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>Secure data handling</h4>
+          <p>Data is hosted in India and encrypted in transit over HTTPS. Ask us for our security summary.</p>
+        </div>
+
+        <!-- Card 4: Audit Trails & Engineering Pipeline -->
+        <div class="security-card">
+          <div class="security-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
+          </div>
+          <h4>Supports NABH Documentation &amp; ABDM Roadmap</h4>
+          <p>Time-stamped entries on every check-in, alert, and sign-off; ABDM &amp; DPDP Act 2023 alignment in active development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What is Available Today & Engineering Roadmap -->
+  <section class="capabilities-roadmap-section" id="availability-roadmap" style="padding: 4.5rem 0; background: #F8FAFC; border-bottom: 1px solid var(--color-border);">
     <div class="container">
       <!-- Capabilities vs Roadmap Truth-in-Product Comparison Grid -->
       <div class="capabilities-roadmap-banner" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: 2.5rem; margin-bottom: 3.5rem; box-shadow: var(--shadow-card);">
@@ -841,6 +1246,334 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- 30-Day Hospital Departmental Pilot Section -->
+  <section class="hospital-pilot-section" id="pilot" style="padding: 5.5rem 0; background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%); border-bottom: 1px solid #A7F3D0;">
+    <div class="container">
+      <div class="pilot-card" style="max-width: 860px; margin: 0 auto; background: #FFFFFF; border: 2px solid #86EFAC; border-radius: var(--radius-xl); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.1);">
+        <div style="text-align: center; margin-bottom: 2.25rem;">
+          <span style="background: #DCFCE7; color: #166534; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 9999px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em;">30-Day Surgical Department Pilot</span>
+          <h2 style="font-size: 2rem; font-weight: 800; color: #14532D; margin-top: 0.85rem; margin-bottom: 0.75rem;">30-Day Surgical Department Pilot Offer</h2>
+          <p style="color: #475569; font-size: 1.05rem; line-height: 1.6; margin: 0;">
+            We are opening pilot slots with a small number of surgical departments. Validate patient adherence, nurse time savings, and early alert efficacy with zero complex IT integration required.
+          </p>
+        </div>
+
+        <div class="pilot-grid">
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
+            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1B6A7D" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+              <span>Pilot Scope</span>
+            </strong>
+            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">50 surgical patients across 2 operating surgeons (General, Laparoscopy, Ortho).</p>
+          </div>
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
+            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span>Ready in 5 business days</span>
+            </strong>
+            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">Turnkey coordinator setup, ready in 5 business days—no HIS integration required.</p>
+          </div>
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
+            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1B6A7D" stroke-width="2.2" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span>Executive Deliverables</span>
+            </strong>
+            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">Weekly adherence, nurse time-savings, and early alert logs to validate ROI.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center;">
+          <a href="#demo-form" class="btn btn-primary pilot-cta-btn">
+            <span>Apply for 30-day pilot</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <span style="display: block; font-size: 0.8rem; color: #64748B; margin-top: 0.75rem;">Limited to 3 surgical departments per hospital network per quarter.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Frequently Asked Questions (FAQ) Accordion -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-chip">FREQUENTLY ASKED QUESTIONS</div>
+        <h2 class="section-title">Answers for Clinical Leadership &amp; Care Operations</h2>
+        <p>Everything hospital executives, medical directors, and RPM program managers need to know about deploying PattaCare.</p>
+      </div>
+
+      <div class="faq-list">
+        <!-- AEO Question 1 -->
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true">
+            <span>What is post-discharge remote patient monitoring?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>Post-discharge remote patient monitoring (RPM) is the continuous, home-based tracking of a patient's vital signs and recovery symptoms after leaving the hospital to catch complications early and prevent 30-day readmissions.</strong> PattaCare automates this for hospital surgical departments and healthcare networks worldwide using conversational WhatsApp daily triage check-ins, plug-and-play cellular 4G medical devices, and automated SBAR surgical notes.</p>
+          </div>
+        </div>
+
+        <!-- AEO Question 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How does PattaCare integrate with WhatsApp for surgical recovery?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>PattaCare is built on the WhatsApp Business Platform so patients reply on the app they already use—with no mobile app to download.</strong> Structured two-way daily check-ins and wound photos feed rule-based triage and pre-drafted SBAR notes for surgical teams.</p>
+          </div>
+        </div>
+
+        <!-- AEO Question 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How does PattaCare approach India's DPDP Act and ABDM?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>PattaCare is designed with India's DPDP Act 2023 and ABDM interoperability in mind. Our data model follows HL7 FHIR R4, and ABDM/ABHA integration and DPDP consent tooling are in active development.</strong> Data is protected in transit and at rest; ask us for our security summary.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What clinical programs does the PattaCare RPM platform support?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>PattaCare supports four primary clinical verticals: Chronic Disease Management, Post-Operative Recovery, Medication Adherence, and Early Deterioration Alerts.</strong> This spans Hypertension, Diabetes &amp; CGM, Heart Failure, COPD, 30-day surgical trajectory &amp; SSI surveillance, smart pillbox tracking, and NEWS2 scoring to prevent acute emergency readmissions.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="faq-item faq-extra faq-extra-hidden">
+          <button class="faq-question" aria-expanded="false">
+            <span>Does PattaCare make automated clinical decisions or replace physicians?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>No, PattaCare operates strictly as an intelligent clinical visibility and exception-based triage engine without making autonomous medical decisions.</strong> All medical diagnoses, therapeutic interventions, medication titrations, and care plan modifications remain strictly under the authority of licensed healthcare professionals.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 6 -->
+        <div class="faq-item faq-extra faq-extra-hidden">
+          <button class="faq-question" aria-expanded="false">
+            <span>How are patients and designated family caregivers kept informed?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>With explicit patient consent, designated family members can be looped in via WhatsApp summaries when key recovery milestones are updated.</strong> In an escalation event, hospital surgical teams and designated caregivers are promptly alerted via multi-tier protocols.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 7 -->
+        <div class="faq-item faq-extra faq-extra-hidden">
+          <button class="faq-question" aria-expanded="false">
+            <span>Which medical devices and telemetry hardware can be connected to PattaCare?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>PattaCare provides device-agnostic ingestion supporting cellular 4G and Bluetooth (BLE) blood pressure cuffs, continuous glucose monitors (CGM), pulse oximeters, smart scales, thermometers, and smart pillboxes.</strong> All vital sign readings normalize into HL7 FHIR Observation standards.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 8 -->
+        <div class="faq-item faq-extra faq-extra-hidden">
+          <button class="faq-question" aria-expanded="false">
+            <span>How does PattaCare integrate with hospital systems and data standards?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p><strong>PattaCare is built on the HL7 FHIR R4 standard data architecture for structured observation modeling and SBAR handover export.</strong> Direct Indian HIS API adapters and ABDM/ABHA ID auto-linking are in active rollout to support full hospital EMR continuity.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-toggle-wrap">
+        <button type="button" class="faq-toggle-btn" id="faq-toggle-btn" aria-expanded="false">Show All 8 FAQs ↓</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. B2B Consultation / Demo Booking Section -->
+  <section class="demo-section" id="demo-form">
+    <div class="container demo-grid">
+      <div>
+        <div class="badge-chip teal">Partner with PattaCare</div>
+        <h2 style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Schedule an RPM Platform Demonstration</h2>
+        <p style="margin-bottom: 1.75rem;">
+          Connect with our clinical operations team to see the surgeon &amp; coordinator worklist live and launch a 30-day pilot (ready in 5 business days). Response within 2 business hours.
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2rem;">
+          <div style="display: flex; gap: 0.85rem; align-items: center;">
+            <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--color-teal-light); display: flex; align-items: center; justify-content: center; color: var(--color-teal); flex-shrink: 0;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <strong style="color: var(--color-text-primary);">Dedicated Clinical Solutions Director</strong>
+              <div style="font-size: 0.85rem; color: var(--color-text-secondary);">Custom program design for chronic disease, post-op recovery, or surgical departments.</div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 0.85rem; align-items: center;">
+            <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--color-teal-light); display: flex; align-items: center; justify-content: center; color: var(--color-teal); flex-shrink: 0;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <div>
+              <strong style="color: var(--color-text-primary);">Worklist walkthrough</strong>
+              <div style="font-size: 0.85rem; color: var(--color-text-secondary);">Interactive review of coordinator queues, device ingestion, and escalation timers.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Clinical Liaison & India HQ Contact Information -->
+        <div class="direct-contact-card">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.65rem;">
+            <h4 style="margin: 0; font-size: 1.05rem; color: var(--color-text-primary); font-weight: 700;">Clinical Liaison &amp; India HQ</h4>
+            <span style="font-size: 0.75rem; background: var(--color-teal-light); color: var(--color-teal-dark); padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); font-weight: 700;">Bengaluru HQ</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 1rem;">
+            Connect directly with our clinical solutions team in Bengaluru to schedule a surgical department walkthrough, review 30-day pilot protocols, or discuss HIS integration:
+          </p>
+
+          <!-- Official Clinical Email -->
+          <div class="contact-email-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div style="display: flex; flex-direction: column;">
+              <span style="font-size: 0.75rem; color: #475569; font-weight: 700; text-transform: uppercase;">Direct Inquiries:</span>
+              <a href="mailto:hi@pattacare.com" title="Email PattaCare Team">hi@pattacare.com</a>
+            </div>
+          </div>
+
+          <!-- Regional Phone Numbers -->
+          <div class="regional-phone-grid">
+            <div class="regional-phone-item">
+              <div class="region-badge">
+                <span>🇮🇳</span>
+                <span>Bengaluru (HQ &amp; Clinical Operations)</span>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem;">
+                <a href="tel:+919346317790" class="phone-link">+91 93463 17790</a>
+                <a href="tel:+917010642399" class="phone-link" style="font-size: 0.82rem; color: var(--color-teal); opacity: 0.9;">+91 70106 42399</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company Office Address -->
+          <div class="contact-address-box" style="margin-top: 1rem; padding: 0.85rem 1rem; background: var(--color-surface-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 0.84rem; display: flex; flex-direction: column; gap: 0.65rem;">
+            <div style="display: flex; gap: 0.65rem; align-items: flex-start;">
+              <span>🇮🇳</span>
+              <div>
+                <strong style="color: var(--color-text-primary); display: block; margin-bottom: 0.15rem; font-size: 0.85rem;">India Headquarters &amp; Clinical Operations:</strong>
+                <span style="color: var(--color-text-secondary); line-height: 1.45; display: block;">No. 472/7 Balaji Arcade, Ejipura, Koramangala 4th Block, Bengaluru, Karnataka - 560095, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct WhatsApp Contact Box with Live Click-to-Chat -->
+        <a href="https://wa.me/919346317790?text=Hello%20PattaCare%20Clinical%20Team%2C%20I%20would%20like%20to%20schedule%20a%20surgical%20post-op%20demonstration." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: block;">
+          <div style="background: #E8F8F1; border: 1px solid #A7F3D0; border-radius: 12px; padding: 1.25rem; display: flex; align-items: center; gap: 1rem; transition: transform 0.2s, box-shadow 0.2s;">
+            <div style="width: 44px; height: 44px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; color: #FFF; flex-shrink: 0;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            </div>
+            <div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <strong style="color: #065F46; font-size: 0.95rem;">Prefer Direct WhatsApp Discussion?</strong>
+                <span style="font-size: 0.72rem; background: #25D366; color: #FFF; padding: 0.1rem 0.45rem; border-radius: 4px; font-weight: 700;">Chat Live ↗</span>
+              </div>
+              <p style="margin: 0; font-size: 0.85rem; color: #047857;">Click to connect directly with our enterprise clinical team on WhatsApp.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Demo Form Card (5 Streamlined B2B Fields) -->
+      <div class="demo-form-card">
+        <h3 style="margin-bottom: 0.5rem;">Request Hospital Platform Demonstration</h3>
+        <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Submit your details and a dedicated clinical solutions director will respond within 2 business hours.</p>
+
+        <form id="b2b-demo-form">
+          <!-- Honeypot anti-spam field (hidden from real users) -->
+          <input type="text" name="website" id="website" style="display:none !important; position:absolute; left:-9999px;" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Doctor / Administrator Name *</label>
+              <input type="text" id="full-name" class="form-control" placeholder="Dr. Rajesh Verma" required>
+            </div>
+            <div class="form-group">
+              <label for="work-email">Official Work Email *</label>
+              <input type="email" id="work-email" class="form-control" placeholder="dr.rajesh@hospital.in" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="organization-name">Hospital / Healthcare Group Name *</label>
+              <input type="text" id="organization-name" class="form-control" placeholder="Hospital Network / Surgical Center Name" required>
+            </div>
+            <div class="form-group">
+              <label for="specialty">Target Department <span style="font-size: 0.8rem; font-weight: normal; color: var(--color-text-secondary);">(Optional)</span></label>
+              <select id="specialty" class="form-control">
+                <option value="General Surgery" selected>General &amp; Laparoscopic Surgery</option>
+                <option value="Orthopedics">Orthopedics &amp; Joint Arthroplasty</option>
+                <option value="Day Care">Day Care / Ambulatory Surgery</option>
+                <option value="Cardiology">Cardiovascular Surgical Recovery</option>
+                <option value="Multi-Specialty">Multi-Specialty Surgical Network</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-intent">I'd like to: *</label>
+            <select id="inquiry-intent" class="form-control" required>
+              <option value="See a demo">See a demo</option>
+              <option value="Apply for the 30-day pilot">Apply for the 30-day pilot</option>
+              <option value="Both">Both</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="phone-number">Official Mobile / WhatsApp Number <span style="font-size: 0.8rem; font-weight: normal; color: var(--color-text-secondary);">(Optional)</span></label>
+            <input type="tel" id="phone-number" class="form-control" placeholder="+91 98765 43210">
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="demo-submit-btn" style="width: 100%;">
+            <span>Book a demo</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+
+          <!-- Error Alert Container -->
+          <div id="form-error-message" style="display: none; padding: 0.85rem 1.15rem; background: #FEF2F2; border: 1px solid #FECACA; border-radius: 8px; color: #991B1B; font-size: 0.88rem; margin-top: 1rem; align-items: center; gap: 0.65rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2" style="flex-shrink: 0;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span id="form-error-text">Unable to schedule demonstration. Please verify your details or email hi@pattacare.com.</span>
+          </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="form-success-message" style="display: none; padding: 2rem; text-align: center; background: #FFFFFF; border-radius: 12px; border: 1px solid var(--color-teal); margin-top: 1rem;">
+          <div style="width: 52px; height: 52px; border-radius: 50%; background: var(--color-teal-light); color: var(--color-teal-dark); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h4 style="color: var(--color-text-primary); margin-bottom: 0.5rem;">Demonstration Scheduled!</h4>
+          <p style="font-size: 0.95rem; margin: 0;">Thank you for connecting with PattaCare. Our clinical solutions director will contact you within 2 hours to confirm your calendar invitation and customized hospital walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expansion Programs: Chronic Care, Medication Adherence & NEWS2 -->
+  <section class="capabilities-section" id="capabilities" style="position: relative;">
+    <div id="rpm-showcase" style="position: absolute; top: -85px;"></div>
+    <div class="container">
       <div class="section-header">
         <div class="badge-chip teal">BEYOND POST-OP • OPTIONAL MODULES</div>
         <h2 class="section-title">Optional Chronic Care &amp; Specialty Continuity Modules</h2>
@@ -1313,733 +2046,6 @@
             <strong>Offline Operation &amp; Auto-Sync</strong>
             <p>Devices and mobile interfaces buffer observations during network outages and reconcile timestamps without duplicate alerts.</p>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- The Clinical Workflow: The 4-Step Daily Loop -->
-  <section class="care-loop-section" id="care-loop" style="padding: 5.5rem 0; background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
-    <div class="container">
-      <div class="section-header" style="text-align: center; max-width: 820px; margin: 0 auto 3.5rem;">
-        <div class="badge-chip teal">CLINICAL RECOVERY CONTINUUM</div>
-        <h2 class="section-title">The 4-Step Daily Recovery Loop for Post-Discharge RPM</h2>
-        <p style="color: var(--color-text-secondary); font-size: 1.05rem;">
-          How surgical care teams maintain continuous post-discharge oversight without adding administrative overhead to nurses or doctors.
-        </p>
-      </div>
-
-      <div class="daily-loop-grid daily-loop-connected" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;">
-        <!-- Step 1 -->
-        <div class="loop-step-card loop-connected-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.85rem; position: relative;">
-          <div style="width: 40px; height: 40px; border-radius: 50%; background: #E8F8F1; color: #047857; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem;">
-            1
-          </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #047857; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">09:00 AM Daily Prompt</span>
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">WhatsApp Check-In</h4>
-          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
-            60-second recovery check (Pain, Temp, Intake, Wound) right on WhatsApp.
-          </p>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
-          <div style="width: 40px; height: 40px; border-radius: 50%; background: #F0F8FA; color: #145B6B; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem; border: 1px solid #BCE1EA;">
-            2
-          </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #145B6B; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">Deterministic Engine</span>
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Rule-Based Triage</h4>
-          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
-            Triage is rule-based and clinician-defined (Green / Amber / Red).
-          </p>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
-          <div style="width: 40px; height: 40px; border-radius: 50%; background: #FEF3C7; color: #B45309; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem;">
-            3
-          </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #B45309; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">Ward Coordinator View</span>
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Prioritized Care Queue</h4>
-          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
-            Routine patients stay green; only clinical deviations surface to nurses.
-          </p>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="loop-step-card" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; position: relative;">
-          <div style="width: 40px; height: 40px; border-radius: 50%; background: #FEF2F2; color: #DE4B3F; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.1rem; border: 1px solid #FECACA;">
-            4
-          </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #C83226; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">SBAR AI Agent Assistance</span>
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Surgeon Review &amp; Sign-Off</h4>
-          <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
-            Auto-drafted SBAR handover notes ready for 1-click surgeon review and sign-off.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Clinical Visibility: 3-Step Sequence Comparing Traditional Care vs. PattaCare -->
-  <section class="clinical-visibility-section" id="clinical-visibility" style="position: relative;">
-    <div id="interactive-demo" style="position: absolute; top: -85px;"></div>
-    <div class="container">
-      <div class="section-header">
-        <div class="badge-chip teal">CLINICAL VISIBILITY WORKFLOW</div>
-        <h2 class="section-title">Traditional Care vs. PattaCare: The Post-Discharge RPM Difference</h2>
-        <p>How PattaCare eliminates alert fatigue and patient app dropouts with automated WhatsApp engagement and exception-based triage.</p>
-      </div>
-
-      <div class="comparison-workflow-grid">
-        <!-- Column 1: Traditional RPM -->
-        <div class="comparison-column traditional-column">
-          <div class="column-header-card traditional">
-            <div class="column-title-wrap">
-              <span class="column-badge badge-traditional">Alarm Fatigue &amp; Clunky Apps</span>
-              <h3 class="column-title">Traditional RPM</h3>
-            </div>
-            <div class="column-icon-wrap" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            </div>
-          </div>
-
-          <div class="sequence-steps-container">
-            <!-- Step 1 -->
-            <div class="sequence-step-card traditional-step">
-              <div class="step-marker traditional">
-                <span class="step-num">1</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Alert Overload</h4>
-                <p class="step-point">Unstratified raw alerts daily</p>
-                <span class="step-detail-tag">High Alarm Fatigue</span>
-              </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="sequence-step-card traditional-step">
-              <div class="step-marker traditional">
-                <span class="step-num">2</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Friction &amp; Abandonment</h4>
-                <p class="step-point">Patient apps often struggle with long-term engagement</p>
-                <span class="step-detail-tag">Complex Portals &amp; Passwords</span>
-              </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="sequence-step-card traditional-step">
-              <div class="step-marker traditional">
-                <span class="step-num">3</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Operational Burden</h4>
-                <p class="step-point">Manual chart notes and constant phone tag</p>
-                <span class="step-detail-tag">Unproductive Nurse Hours</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Column 2: PattaCare Workflow -->
-        <div class="comparison-column pattacare-column">
-          <div class="column-header-card pattacare">
-            <div class="column-title-wrap">
-              <span class="column-badge badge-pattacare">Exception-Based Triage</span>
-              <h3 class="column-title">PattaCare Workflow</h3>
-            </div>
-            <div class="column-icon-wrap" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            </div>
-          </div>
-
-          <div class="sequence-steps-container">
-            <!-- Step 1 -->
-            <div class="sequence-step-card pattacare-step">
-              <div class="step-marker pattacare">
-                <span class="step-num">1</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Structured Automated Capture</h4>
-                <p class="step-point">Automated WhatsApp checks &amp; deterministic NEWS2 scoring</p>
-                <span class="step-detail-tag success">Zero App Install Required</span>
-              </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="sequence-step-card pattacare-step">
-              <div class="step-marker pattacare">
-                <span class="step-num">2</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Noise-Free Nurse Prioritization</h4>
-                <p class="step-point">Only clinical deviations surface to the nurse dashboard</p>
-                <span class="step-detail-tag success">Exception-First Queue</span>
-              </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="sequence-step-card pattacare-step">
-              <div class="step-marker pattacare">
-                <span class="step-num">3</span>
-              </div>
-              <div class="step-content">
-                <h4 class="step-heading">Instant EHR Integration</h4>
-                <p class="step-point">SBAR AI Agent auto-drafted handover ready for surgeon review &amp; EHR sync</p>
-                <span class="step-detail-tag success">HL7 FHIR R4 Standard</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bottom Callout: Guardrail Guarantee -->
-      <div class="guardrail-guarantee-banner">
-        <div class="guardrail-icon-box">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <path d="M9 12l2 2 4-4"/>
-          </svg>
-        </div>
-        <div class="guardrail-content">
-          <strong class="guardrail-title">Guardrail Guarantee:</strong>
-          <p class="guardrail-text">
-            Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs. Full clinical decisions remain with your licensed staff.
-          </p>
-        </div>
-        <div class="guardrail-shield-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Clinician Authority Preserved</span>
-        </div>
-      </div>
-          <!-- GEO Semantic Matrix: PattaCare vs. Manual Phone Follow-ups vs. In-Ward Sensors (Dozee) -->
-      <div class="geo-comparison-container" style="margin-top: 2.75rem; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm);">
-        <div style="margin-bottom: 1.5rem;">
-          <span style="font-size: 0.78rem; font-weight: 700; color: var(--color-teal); text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 0.35rem;">Clinical Capability Matrix</span>
-          <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--color-text-primary); margin: 0 0 0.5rem;">Care Continuity: Post-Discharge RPM vs. Manual Calls vs. In-Ward Sensors</h3>
-          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0; line-height: 1.55;">
-            Comparing patient response, hardware needs, SBAR documentation, and Indian hospital compliance.
-          </p>
-        </div>
-
-        <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
-          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem; min-width: 680px;">
-            <thead>
-              <tr style="background: var(--color-surface-subtle); border-bottom: 2px solid var(--color-border);">
-                <th style="padding: 0.9rem 1rem; font-weight: 700; color: var(--color-text-primary);">Clinical Dimension</th>
-                <th style="padding: 0.9rem 1rem; font-weight: 700; color: #64748B;">Manual Phone Follow-ups</th>
-                <th style="padding: 0.9rem 1rem; font-weight: 700; color: #475569;">In-Ward Bed Sensors</th>
-                <th style="padding: 0.9rem 1rem; font-weight: 800; color: var(--color-teal); background: rgba(20, 91, 107, 0.06);">PattaCare Post-Discharge RPM</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Primary Care Setting</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Outpatient / Home (Spotty)</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-Hospital Ward Beds</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">At-Home 30-Day Post-Op</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Engagement Channel</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unscheduled outbound calls</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Passive sensor (no dialogue)</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Two-way WhatsApp triage</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Setup &amp; Friction</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Patient apps often struggle with retention</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Under-mattress installation</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">No App to Download (WhatsApp)</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Optional Hardware</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">None / Manual recall</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Fixed BCG ward sheet</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Optional 4G BP, SpO2, CGM, Pillbox</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Handovers</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unstructured notes</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Nursing station alerts</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">SBAR AI Notes + Surgeon Sign-Off</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Impact</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Delayed SSI detection</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-ward early warning</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Earlier SSI flags • Exception-focused triage</td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Regulatory Standards &amp; Interoperability</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Manual call logs</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Proprietary ward gateway</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 data model; ABDM integration and DPDP consent tooling in development; supports NABH documentation needs</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Dual-Persona Architecture: Patient & Caregiver vs. Clinician & Care Coordinator -->
-  <section class="dual-value-section" id="care-personas">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge-chip">MULTIPLE TARGET PERSONAS</div>
-        <h2 class="section-title">Designed for Patients &amp; Families. Engineered for Care Teams.</h2>
-        <p>Frictionless for patients at home—structured clinical control for nurses and surgeons.</p>
-      </div>
-
-      <div class="persona-cards-grid">
-        <!-- Persona Card 1: Patients & Family Caregivers -->
-        <div class="persona-card patient-side">
-          <div class="persona-card-header">
-            <div class="persona-icon-badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <div>
-              <h3 class="persona-title">Patients &amp; Family Caregivers</h3>
-              <span class="persona-subtitle">Zero Learning Curve • WhatsApp-Native</span>
-            </div>
-          </div>
-          <p class="persona-lead">
-            No passwords or complex portals during recovery.
-          </p>
-          <ul class="persona-features-list">
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>Zero App Downloads:</strong> Reply on WhatsApp via buttons or voice in native languages.</span>
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>Auto-Syncing Devices:</strong> Cellular &amp; BLE monitors upload readings automatically.</span>
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>Family Updates:</strong> Caregivers receive milestone &amp; vital updates with consent.</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Persona Card 2: Clinicians, Care Coordinators & Hospital Admins -->
-        <div class="persona-card clinical-side">
-          <div class="persona-card-header">
-            <div class="persona-icon-badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
-            <div>
-              <h3 class="persona-title">Nurses, Surgeons &amp; Hospital Admins</h3>
-              <span class="persona-subtitle">Risk-Stratified Worklist • Zero Alert Fatigue</span>
-            </div>
-          </div>
-          <p class="persona-lead">
-            Reduce time spent on follow-up calls so coordinators focus on patients who need attention.
-          </p>
-          <ul class="persona-features-list">
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>Exception-First Worklist:</strong> Sorted by NEWS2 scores and clinical severity.</span>
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>Timed Escalations:</strong> Tiered routing with backup re-assignment if unacknowledged.</span>
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              <span><strong>HL7 FHIR R4 &amp; Audit Trails:</strong> Time-stamped triage &amp; surgeon sign-off logs.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. Hospital Platform Architecture, Standards & Safety & Governance -->
-  <section class="security-architecture-section security-dark-anchor" id="security-architecture">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge-chip teal">INSTITUTIONAL GOVERNANCE</div>
-        <h2 class="section-title">Safety &amp; Governance</h2>
-        <p>Enterprise clinical safety, India-hosted data and time-stamped audit trails—with clinicians always in control.</p>
-      </div>
-
-      <!-- Visual 3-Layer Safe Architecture Strip -->
-      <div class="security-arch-diagram" aria-label="Safe Clinical Architecture Flow">
-        <div class="arch-node">
-          <span class="arch-tier">CHANNELS</span>
-          <strong>WhatsApp &amp; Surgeon Cockpit</strong>
-        </div>
-        <span class="arch-arrow" aria-hidden="true">→</span>
-        <div class="arch-node core">
-          <span class="arch-tier">SAFE CORE</span>
-          <strong>Deterministic Rules + SBAR Guardrails</strong>
-        </div>
-        <span class="arch-arrow" aria-hidden="true">→</span>
-        <div class="arch-node">
-          <span class="arch-tier">INDIA-HOSTED DATA</span>
-          <strong>HL7 FHIR R4 • HTTPS in transit</strong>
-        </div>
-      </div>
-
-      <div class="security-grid">
-        <!-- Card 1: Clinical Governance -->
-        <div class="security-card">
-          <div class="security-icon-box">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h4>Rule-Based Clinical Triage</h4>
-          <p>Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs.</p>
-        </div>
-
-        <!-- Card 2: HL7 FHIR R4 Core Architecture -->
-        <div class="security-card">
-          <div class="security-icon-box">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          </div>
-          <h4>HL7 FHIR R4 Data Model</h4>
-          <p>Standardized observation schemas ensure vendor-agnostic device ingestion and clean HIS interoperability.</p>
-        </div>
-
-        <!-- Card 3: Data Protection & In-Transit Security -->
-        <div class="security-card">
-          <div class="security-icon-box">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <h4>Secure data handling</h4>
-          <p>Data is hosted in India and encrypted in transit over HTTPS. Ask us for our security summary.</p>
-        </div>
-
-        <!-- Card 4: Audit Trails & Engineering Pipeline -->
-        <div class="security-card">
-          <div class="security-icon-box">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
-          </div>
-          <h4>Supports NABH Documentation &amp; ABDM Roadmap</h4>
-          <p>Time-stamped entries on every check-in, alert, and sign-off; ABDM &amp; DPDP Act 2023 alignment in active development.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 30-Day Hospital Departmental Pilot Section -->
-  <section class="hospital-pilot-section" id="pilot" style="padding: 5.5rem 0; background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%); border-bottom: 1px solid #A7F3D0;">
-    <div class="container">
-      <div class="pilot-card" style="max-width: 860px; margin: 0 auto; background: #FFFFFF; border: 2px solid #86EFAC; border-radius: var(--radius-xl); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.1);">
-        <div style="text-align: center; margin-bottom: 2.25rem;">
-          <span style="background: #DCFCE7; color: #166534; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 9999px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em;">30-Day Surgical Department Pilot</span>
-          <h2 style="font-size: 2rem; font-weight: 800; color: #14532D; margin-top: 0.85rem; margin-bottom: 0.75rem;">30-Day Surgical Department Pilot Offer</h2>
-          <p style="color: #475569; font-size: 1.05rem; line-height: 1.6; margin: 0;">
-            We are opening pilot slots with a small number of surgical departments. Validate patient adherence, nurse time savings, and early alert efficacy with zero complex IT integration required.
-          </p>
-        </div>
-
-        <div class="pilot-grid">
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
-            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1B6A7D" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
-              <span>Pilot Scope</span>
-            </strong>
-            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">50 surgical patients across 2 operating surgeons (General, Laparoscopy, Ortho).</p>
-          </div>
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
-            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              <span>Ready in 5 business days</span>
-            </strong>
-            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">Turnkey coordinator setup, ready in 5 business days—no HIS integration required.</p>
-          </div>
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: var(--radius-md); padding: 1.25rem;">
-            <strong style="color: #0F172A; display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.35rem;">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1B6A7D" stroke-width="2.2" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-              <span>Executive Deliverables</span>
-            </strong>
-            <p style="color: #64748B; font-size: 0.88rem; margin: 0; line-height: 1.5;">Weekly adherence, nurse time-savings, and early alert logs to validate ROI.</p>
-          </div>
-        </div>
-
-        <div style="text-align: center;">
-          <a href="#demo-form" class="btn btn-primary pilot-cta-btn">
-            <span>Apply for 30-day pilot</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </a>
-          <span style="display: block; font-size: 0.8rem; color: #64748B; margin-top: 0.75rem;">Limited to 3 surgical departments per hospital network per quarter.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8. Frequently Asked Questions (FAQ) Accordion -->
-  <section class="faq-section" id="faq">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge-chip">FREQUENTLY ASKED QUESTIONS</div>
-        <h2 class="section-title">Answers for Clinical Leadership &amp; Care Operations</h2>
-        <p>Everything hospital executives, medical directors, and RPM program managers need to know about deploying PattaCare.</p>
-      </div>
-
-      <div class="faq-list">
-        <!-- AEO Question 1 -->
-        <div class="faq-item active">
-          <button class="faq-question" aria-expanded="true">
-            <span>What is post-discharge remote patient monitoring?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>Post-discharge remote patient monitoring (RPM) is the continuous, home-based tracking of a patient's vital signs and recovery symptoms after leaving the hospital to catch complications early and prevent 30-day readmissions.</strong> PattaCare automates this for hospital surgical departments and healthcare networks worldwide using conversational WhatsApp daily triage check-ins, plug-and-play cellular 4G medical devices, and automated SBAR surgical notes.</p>
-          </div>
-        </div>
-
-        <!-- AEO Question 2 -->
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>How does PattaCare integrate with WhatsApp for surgical recovery?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>PattaCare is built on the WhatsApp Business Platform so patients reply on the app they already use—with no mobile app to download.</strong> Structured two-way daily check-ins and wound photos feed rule-based triage and pre-drafted SBAR notes for surgical teams.</p>
-          </div>
-        </div>
-
-        <!-- AEO Question 3 -->
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>How does PattaCare approach India's DPDP Act and ABDM?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>PattaCare is designed with India's DPDP Act 2023 and ABDM interoperability in mind. Our data model follows HL7 FHIR R4, and ABDM/ABHA integration and DPDP consent tooling are in active development.</strong> Data is protected in transit and at rest; ask us for our security summary.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Item 4 -->
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <span>What clinical programs does the PattaCare RPM platform support?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>PattaCare supports four primary clinical verticals: Chronic Disease Management, Post-Operative Recovery, Medication Adherence, and Early Deterioration Alerts.</strong> This spans Hypertension, Diabetes &amp; CGM, Heart Failure, COPD, 30-day surgical trajectory &amp; SSI surveillance, smart pillbox tracking, and NEWS2 scoring to prevent acute emergency readmissions.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Item 5 -->
-        <div class="faq-item faq-extra faq-extra-hidden">
-          <button class="faq-question" aria-expanded="false">
-            <span>Does PattaCare make automated clinical decisions or replace physicians?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>No, PattaCare operates strictly as an intelligent clinical visibility and exception-based triage engine without making autonomous medical decisions.</strong> All medical diagnoses, therapeutic interventions, medication titrations, and care plan modifications remain strictly under the authority of licensed healthcare professionals.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Item 6 -->
-        <div class="faq-item faq-extra faq-extra-hidden">
-          <button class="faq-question" aria-expanded="false">
-            <span>How are patients and designated family caregivers kept informed?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>With explicit patient consent, designated family members can be looped in via WhatsApp summaries when key recovery milestones are updated.</strong> In an escalation event, hospital surgical teams and designated caregivers are promptly alerted via multi-tier protocols.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Item 7 -->
-        <div class="faq-item faq-extra faq-extra-hidden">
-          <button class="faq-question" aria-expanded="false">
-            <span>Which medical devices and telemetry hardware can be connected to PattaCare?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>PattaCare provides device-agnostic ingestion supporting cellular 4G and Bluetooth (BLE) blood pressure cuffs, continuous glucose monitors (CGM), pulse oximeters, smart scales, thermometers, and smart pillboxes.</strong> All vital sign readings normalize into HL7 FHIR Observation standards.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Item 8 -->
-        <div class="faq-item faq-extra faq-extra-hidden">
-          <button class="faq-question" aria-expanded="false">
-            <span>How does PattaCare integrate with hospital systems and data standards?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p><strong>PattaCare is built on the HL7 FHIR R4 standard data architecture for structured observation modeling and SBAR handover export.</strong> Direct Indian HIS API adapters and ABDM/ABHA ID auto-linking are in active rollout to support full hospital EMR continuity.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="faq-toggle-wrap">
-        <button type="button" class="faq-toggle-btn" id="faq-toggle-btn" aria-expanded="false">Show All 8 FAQs ↓</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. B2B Consultation / Demo Booking Section -->
-  <section class="demo-section" id="demo-form">
-    <div class="container demo-grid">
-      <div>
-        <div class="badge-chip teal">Partner with PattaCare</div>
-        <h2 style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Schedule an RPM Platform Demonstration</h2>
-        <p style="margin-bottom: 1.75rem;">
-          Connect with our clinical operations team to see the surgeon &amp; coordinator worklist live and launch a 30-day pilot (ready in 5 business days). Response within 2 business hours.
-        </p>
-
-        <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2rem;">
-          <div style="display: flex; gap: 0.85rem; align-items: center;">
-            <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--color-teal-light); display: flex; align-items: center; justify-content: center; color: var(--color-teal); flex-shrink: 0;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div>
-              <strong style="color: var(--color-text-primary);">Dedicated Clinical Solutions Director</strong>
-              <div style="font-size: 0.85rem; color: var(--color-text-secondary);">Custom program design for chronic disease, post-op recovery, or surgical departments.</div>
-            </div>
-          </div>
-
-          <div style="display: flex; gap: 0.85rem; align-items: center;">
-            <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--color-teal-light); display: flex; align-items: center; justify-content: center; color: var(--color-teal); flex-shrink: 0;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-            </div>
-            <div>
-              <strong style="color: var(--color-text-primary);">Worklist walkthrough</strong>
-              <div style="font-size: 0.85rem; color: var(--color-text-secondary);">Interactive review of coordinator queues, device ingestion, and escalation timers.</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Direct Clinical Liaison & India HQ Contact Information -->
-        <div class="direct-contact-card">
-          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.65rem;">
-            <h4 style="margin: 0; font-size: 1.05rem; color: var(--color-text-primary); font-weight: 700;">Clinical Liaison &amp; India HQ</h4>
-            <span style="font-size: 0.75rem; background: var(--color-teal-light); color: var(--color-teal-dark); padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); font-weight: 700;">Bengaluru HQ</span>
-          </div>
-          <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 1rem;">
-            Connect directly with our clinical solutions team in Bengaluru to schedule a surgical department walkthrough, review 30-day pilot protocols, or discuss HIS integration:
-          </p>
-
-          <!-- Official Clinical Email -->
-          <div class="contact-email-row">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-teal)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <div style="display: flex; flex-direction: column;">
-              <span style="font-size: 0.75rem; color: #475569; font-weight: 700; text-transform: uppercase;">Direct Inquiries:</span>
-              <a href="mailto:hi@pattacare.com" title="Email PattaCare Team">hi@pattacare.com</a>
-            </div>
-          </div>
-
-          <!-- Regional Phone Numbers -->
-          <div class="regional-phone-grid">
-            <div class="regional-phone-item">
-              <div class="region-badge">
-                <span>🇮🇳</span>
-                <span>Bengaluru (HQ &amp; Clinical Operations)</span>
-              </div>
-              <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem;">
-                <a href="tel:+919346317790" class="phone-link">+91 93463 17790</a>
-                <a href="tel:+917010642399" class="phone-link" style="font-size: 0.82rem; color: var(--color-teal); opacity: 0.9;">+91 70106 42399</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Company Office Address -->
-          <div class="contact-address-box" style="margin-top: 1rem; padding: 0.85rem 1rem; background: var(--color-surface-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 0.84rem; display: flex; flex-direction: column; gap: 0.65rem;">
-            <div style="display: flex; gap: 0.65rem; align-items: flex-start;">
-              <span>🇮🇳</span>
-              <div>
-                <strong style="color: var(--color-text-primary); display: block; margin-bottom: 0.15rem; font-size: 0.85rem;">India Headquarters &amp; Clinical Operations:</strong>
-                <span style="color: var(--color-text-secondary); line-height: 1.45; display: block;">No. 472/7 Balaji Arcade, Ejipura, Koramangala 4th Block, Bengaluru, Karnataka - 560095, India</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Direct WhatsApp Contact Box with Live Click-to-Chat -->
-        <a href="https://wa.me/919346317790?text=Hello%20PattaCare%20Clinical%20Team%2C%20I%20would%20like%20to%20schedule%20a%20surgical%20post-op%20demonstration." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: block;">
-          <div style="background: #E8F8F1; border: 1px solid #A7F3D0; border-radius: 12px; padding: 1.25rem; display: flex; align-items: center; gap: 1rem; transition: transform 0.2s, box-shadow 0.2s;">
-            <div style="width: 44px; height: 44px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; color: #FFF; flex-shrink: 0;">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-            </div>
-            <div>
-              <div style="display: flex; align-items: center; gap: 0.5rem;">
-                <strong style="color: #065F46; font-size: 0.95rem;">Prefer Direct WhatsApp Discussion?</strong>
-                <span style="font-size: 0.72rem; background: #25D366; color: #FFF; padding: 0.1rem 0.45rem; border-radius: 4px; font-weight: 700;">Chat Live ↗</span>
-              </div>
-              <p style="margin: 0; font-size: 0.85rem; color: #047857;">Click to connect directly with our enterprise clinical team on WhatsApp.</p>
-            </div>
-          </div>
-        </a>
-      </div>
-
-      <!-- Demo Form Card (5 Streamlined B2B Fields) -->
-      <div class="demo-form-card">
-        <h3 style="margin-bottom: 0.5rem;">Request Hospital Platform Demonstration</h3>
-        <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Submit your details and a dedicated clinical solutions director will respond within 2 business hours.</p>
-
-        <form id="b2b-demo-form">
-          <!-- Honeypot anti-spam field (hidden from real users) -->
-          <input type="text" name="website" id="website" style="display:none !important; position:absolute; left:-9999px;" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="full-name">Doctor / Administrator Name *</label>
-              <input type="text" id="full-name" class="form-control" placeholder="Dr. Rajesh Verma" required>
-            </div>
-            <div class="form-group">
-              <label for="work-email">Official Work Email *</label>
-              <input type="email" id="work-email" class="form-control" placeholder="dr.rajesh@hospital.in" required>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="organization-name">Hospital / Healthcare Group Name *</label>
-              <input type="text" id="organization-name" class="form-control" placeholder="Hospital Network / Surgical Center Name" required>
-            </div>
-            <div class="form-group">
-              <label for="specialty">Target Department <span style="font-size: 0.8rem; font-weight: normal; color: var(--color-text-secondary);">(Optional)</span></label>
-              <select id="specialty" class="form-control">
-                <option value="General Surgery" selected>General &amp; Laparoscopic Surgery</option>
-                <option value="Orthopedics">Orthopedics &amp; Joint Arthroplasty</option>
-                <option value="Day Care">Day Care / Ambulatory Surgery</option>
-                <option value="Cardiology">Cardiovascular Surgical Recovery</option>
-                <option value="Multi-Specialty">Multi-Specialty Surgical Network</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="inquiry-intent">I'd like to: *</label>
-            <select id="inquiry-intent" class="form-control" required>
-              <option value="See a demo">See a demo</option>
-              <option value="Apply for the 30-day pilot">Apply for the 30-day pilot</option>
-              <option value="Both">Both</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="phone-number">Official Mobile / WhatsApp Number <span style="font-size: 0.8rem; font-weight: normal; color: var(--color-text-secondary);">(Optional)</span></label>
-            <input type="tel" id="phone-number" class="form-control" placeholder="+91 98765 43210">
-          </div>
-
-          <button type="submit" class="btn btn-primary" id="demo-submit-btn" style="width: 100%;">
-            <span>Book a demo</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </button>
-
-          <!-- Error Alert Container -->
-          <div id="form-error-message" style="display: none; padding: 0.85rem 1.15rem; background: #FEF2F2; border: 1px solid #FECACA; border-radius: 8px; color: #991B1B; font-size: 0.88rem; margin-top: 1rem; align-items: center; gap: 0.65rem;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2" style="flex-shrink: 0;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            <span id="form-error-text">Unable to schedule demonstration. Please verify your details or email hi@pattacare.com.</span>
-          </div>
-        </form>
-
-        <!-- Success Message -->
-        <div id="form-success-message" style="display: none; padding: 2rem; text-align: center; background: #FFFFFF; border-radius: 12px; border: 1px solid var(--color-teal); margin-top: 1rem;">
-          <div style="width: 52px; height: 52px; border-radius: 50%; background: var(--color-teal-light); color: var(--color-teal-dark); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h4 style="color: var(--color-text-primary); margin-bottom: 0.5rem;">Demonstration Scheduled!</h4>
-          <p style="font-size: 0.95rem; margin: 0;">Thank you for connecting with PattaCare. Our clinical solutions director will contact you within 2 hours to confirm your calendar invitation and customized hospital walkthrough.</p>
         </div>
       </div>
     </div>
