@@ -160,16 +160,24 @@ function initNavigation() {
   if (mobileToggle && navMenu) {
     mobileToggle.addEventListener('click', () => {
       const isOpen = navMenu.classList.toggle('is-open');
-      mobileToggle.setAttribute('aria-expanded', isOpen);
+      mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
 
-    document.querySelectorAll('.nav-link, .mobile-login-link, .mobile-pilot-link').forEach(link => {
+    document.querySelectorAll('#nav-menu-list .nav-link').forEach(link => {
       link.addEventListener('click', () => {
         if (window.innerWidth <= 1023) {
           navMenu.classList.remove('is-open');
           mobileToggle.setAttribute('aria-expanded', 'false');
         }
       });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navMenu.classList.contains('is-open')) {
+        navMenu.classList.remove('is-open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileToggle.focus();
+      }
     });
 
     window.addEventListener('resize', () => {
