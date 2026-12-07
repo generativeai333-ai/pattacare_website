@@ -4835,3 +4835,50 @@ html, body {
     padding-bottom: 64px;
   }
 }
+
+/* Responsive Comparison Table: Card Stacking Below 640px */
+.comparison-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 639px) {
+  .comparison-matrix-table {
+    min-width: 0 !important;
+  }
+  .comparison-matrix-table thead {
+    display: none;
+  }
+  .comparison-matrix-table tbody,
+  .comparison-matrix-table tr {
+    display: block;
+  }
+  .comparison-matrix-table tr {
+    border: 1px solid var(--color-border) !important;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    background: #FFFFFF;
+  }
+  .comparison-matrix-table td {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.5rem 0 !important;
+    border-bottom: 1px solid #F1F5F9;
+  }
+  .comparison-matrix-table td:last-child {
+    border-bottom: none;
+    border-radius: 8px;
+    padding: 0.6rem 0.75rem !important;
+    margin-top: 0.35rem;
+  }
+  .comparison-matrix-table td::before {
+    content: attr(data-label);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+  }
+}

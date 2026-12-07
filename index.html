@@ -451,10 +451,10 @@
       <div class="cockpit-card hero-minimalist-cockpit use-case-card" id="hero-usecase-container" style="max-width: 1040px; margin: 0 auto;">
           <!-- 4-Tab Navigation Bar -->
           <nav class="use-case-nav-tabs" role="tablist" aria-label="Enterprise Clinical Use Cases">
-            <button type="button" class="use-case-tab-pill active" role="tab" aria-selected="true" data-slide="0">Post-Op</button>
-            <button type="button" class="use-case-tab-pill" role="tab" aria-selected="false" data-slide="1">Step-Down</button>
-            <button type="button" class="use-case-tab-pill" role="tab" aria-selected="false" data-slide="2">Hospital@Home</button>
-            <button type="button" class="use-case-tab-pill" role="tab" aria-selected="false" data-slide="3">Chronic Care</button>
+            <button type="button" class="use-case-tab-pill active" role="tab" id="usecase-tab-0" aria-controls="usecase-panel-0" aria-selected="true" data-slide="0">Post-Op</button>
+            <button type="button" class="use-case-tab-pill" role="tab" id="usecase-tab-1" aria-controls="usecase-panel-1" aria-selected="false" data-slide="1">Step-Down</button>
+            <button type="button" class="use-case-tab-pill" role="tab" id="usecase-tab-2" aria-controls="usecase-panel-2" aria-selected="false" data-slide="2">Hospital@Home</button>
+            <button type="button" class="use-case-tab-pill" role="tab" id="usecase-tab-3" aria-controls="usecase-panel-3" aria-selected="false" data-slide="3">Chronic Care</button>
           </nav>
 
           <div class="cockpit-header-bar">
@@ -473,7 +473,7 @@
           <!-- Relative Content Wrapper -->
           <div class="use-case-content-wrapper">
             <!-- Slide 1: Post-Op (Active) -->
-            <div class="use-case-slide active" data-slide="0">
+            <div class="use-case-slide active" id="usecase-panel-0" role="tabpanel" aria-labelledby="usecase-tab-0" data-slide="0">
               <div class="use-case-grid">
                 <div class="use-case-media">
                   <img src="images/usecase-postop.jpg" alt="Patient replying to a post-op check-in while a nurse reviews the dashboard." class="use-case-img" loading="eager" width="600" height="380">
@@ -494,7 +494,7 @@
             </div>
 
             <!-- Slide 2: Step-Down -->
-            <div class="use-case-slide" data-slide="1">
+            <div class="use-case-slide" id="usecase-panel-1" role="tabpanel" aria-labelledby="usecase-tab-1" data-slide="1">
               <div class="use-case-grid">
                 <div class="use-case-media">
                   <img src="images/usecase-stepdown.jpg" alt="Older patient and family caregiver completing a WhatsApp recovery check-in at home." class="use-case-img" loading="lazy" width="600" height="380">
@@ -515,7 +515,7 @@
             </div>
 
             <!-- Slide 3: Hospital@Home -->
-            <div class="use-case-slide" data-slide="2">
+            <div class="use-case-slide" id="usecase-panel-2" role="tabpanel" aria-labelledby="usecase-tab-2" data-slide="2">
               <div class="use-case-grid">
                 <div class="use-case-media">
                   <img src="images/usecase-hosp-home.jpg" alt="Patient resting at home with a wireless pulse oximeter and cellular hub." class="use-case-img" loading="lazy" width="600" height="380">
@@ -536,7 +536,7 @@
             </div>
 
             <!-- Slide 4: Chronic Care -->
-            <div class="use-case-slide" data-slide="3">
+            <div class="use-case-slide" id="usecase-panel-3" role="tabpanel" aria-labelledby="usecase-tab-3" data-slide="3">
               <div class="use-case-grid">
                 <div class="use-case-media">
                   <img src="images/usecase-chronic.jpg" alt="Patient at home measuring blood pressure with a digital cuff beside a glucometer." class="use-case-img" loading="lazy" width="600" height="380">
@@ -974,8 +974,8 @@
           </p>
         </div>
 
-        <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
-          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem; min-width: 680px;">
+        <div class="comparison-table-wrap">
+          <table class="comparison-matrix-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem; min-width: 680px;">
             <thead>
               <tr style="background: var(--color-surface-subtle); border-bottom: 2px solid var(--color-border);">
                 <th style="padding: 0.9rem 1rem; font-weight: 700; color: var(--color-text-primary);">Clinical Dimension</th>
@@ -986,46 +986,46 @@
             </thead>
             <tbody>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Primary Care Setting</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Outpatient / Home (Spotty)</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-Hospital Ward Beds</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">At-Home 30-Day Post-Op</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Primary Care Setting</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Outpatient / Home (Spotty)</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-Hospital Ward Beds</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">At-Home 30-Day Post-Op</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Engagement Channel</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unscheduled outbound calls</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Passive sensor (no dialogue)</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Two-way WhatsApp triage</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Engagement Channel</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unscheduled outbound calls</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Passive sensor (no dialogue)</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Two-way WhatsApp triage</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Setup &amp; Friction</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Patient apps often struggle with retention</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Under-mattress installation</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">No App to Download (WhatsApp)</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Setup &amp; Friction</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Patient apps often struggle with retention</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Under-mattress installation</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">No App to Download (WhatsApp)</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Optional Hardware</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">None / Manual recall</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Fixed BCG ward sheet</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Optional 4G BP, SpO2, CGM, Pillbox</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Optional Hardware</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">None / Manual recall</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Fixed BCG ward sheet</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Optional 4G BP, SpO2, CGM, Pillbox</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Handovers</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unstructured notes</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Nursing station alerts</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">SBAR AI Notes + Surgeon Sign-Off</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Handovers</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Unstructured notes</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Nursing station alerts</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">SBAR AI Notes + Surgeon Sign-Off</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Impact</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Delayed SSI detection</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-ward early warning</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Earlier SSI flags • Exception-focused triage</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Clinical Impact</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Delayed SSI detection</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">In-ward early warning</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Earlier SSI flags • Exception-focused triage</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Regulatory Standards &amp; Interoperability</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Manual call logs</td>
-                <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Proprietary ward gateway</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 data model; ABDM integration and DPDP consent tooling in development; supports NABH documentation needs</td>
+                <td data-label="Clinical Dimension" style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Regulatory Standards &amp; Interoperability</td>
+                <td data-label="Manual Phone Follow-ups" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Manual call logs</td>
+                <td data-label="In-Ward Bed Sensors" style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Proprietary ward gateway</td>
+                <td data-label="PattaCare Post-Discharge RPM" style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 data model; ABDM integration and DPDP consent tooling in development; supports NABH documentation needs</td>
               </tr>
             </tbody>
           </table>
@@ -1515,16 +1515,16 @@
 
       <!-- Tab Navigation Buttons -->
       <div class="rpm-tabs-nav" role="tablist" aria-label="RPM Clinical Verticals">
-        <button class="rpm-tab-btn active" data-tab="chronic" id="tab-btn-chronic" role="tab" aria-selected="true">
+        <button type="button" class="rpm-tab-btn active" data-tab="chronic" id="tab-btn-chronic" role="tab" aria-controls="pane-chronic" aria-selected="true">
           <span>1. Chronic Disease</span>
         </button>
-        <button class="rpm-tab-btn" data-tab="postop" id="tab-btn-postop" role="tab" aria-selected="false">
+        <button type="button" class="rpm-tab-btn" data-tab="postop" id="tab-btn-postop" role="tab" aria-controls="pane-postop" aria-selected="false">
           <span>2. Post-Op Recovery</span>
         </button>
-        <button class="rpm-tab-btn" data-tab="adherence" id="tab-btn-adherence" role="tab" aria-selected="false">
+        <button type="button" class="rpm-tab-btn" data-tab="adherence" id="tab-btn-adherence" role="tab" aria-controls="pane-adherence" aria-selected="false">
           <span>3. Medication Adherence</span>
         </button>
-        <button class="rpm-tab-btn" data-tab="alerts" id="tab-btn-alerts" role="tab" aria-selected="false">
+        <button type="button" class="rpm-tab-btn" data-tab="alerts" id="tab-btn-alerts" role="tab" aria-controls="pane-alerts" aria-selected="false">
           <span>4. NEWS2 Deterioration</span>
         </button>
       </div>

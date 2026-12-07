@@ -52,10 +52,11 @@ function initRpmTabs() {
   const tabBtns = document.querySelectorAll('.rpm-tab-btn');
   const tabPanes = document.querySelectorAll('.rpm-tab-pane');
 
-  tabBtns.forEach(btn => {
+  const tabList = Array.from(tabBtns);
+  tabList.forEach((btn, idx) => {
     btn.addEventListener('click', () => {
       const tabKey = btn.getAttribute('data-tab') || btn.getAttribute('data-target');
-      tabBtns.forEach(b => {
+      tabList.forEach(b => {
         b.classList.remove('active');
         b.setAttribute('aria-selected', 'false');
       });
@@ -64,6 +65,19 @@ function initRpmTabs() {
       btn.setAttribute('aria-selected', 'true');
       const targetPane = document.getElementById(`pane-${tabKey}`) || document.getElementById(tabKey);
       if (targetPane) targetPane.classList.add('active');
+    });
+
+    btn.addEventListener('keydown', (e) => {
+      let nextIdx = -1;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabList.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabList.length) % tabList.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = tabList.length - 1;
+      if (nextIdx !== -1) {
+        e.preventDefault();
+        tabList[nextIdx].focus();
+        tabList[nextIdx].click();
+      }
     });
   });
 
