@@ -788,7 +788,7 @@
               </li>
               <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
                 <span style="color: #16A34A; font-weight: 700;">✓</span>
-                <span><strong>Deterministic Triage Engine:</strong> Rule-based Green/Amber/Red routing with zero hallucination.</span>
+                <span><strong>Rule-Based Triage Engine:</strong> Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs.</span>
               </li>
               <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
                 <span style="color: #16A34A; font-weight: 700;">✓</span>
@@ -819,7 +819,7 @@
               </li>
               <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
                 <span style="color: #145B6B; font-weight: 700;">➔</span>
-                <span><strong>DPDP Act 2023 Self-Service:</strong> Granular patient consent revocation dashboard.</span>
+                <span><strong>DPDP Act 2023 alignment:</strong> Granular patient consent revocation and privacy tooling in active development.</span>
               </li>
               <li style="display: flex; align-items: flex-start; gap: 0.5rem;">
                 <span style="color: #145B6B; font-weight: 700;">➔</span>
@@ -1347,7 +1347,7 @@
           <span style="font-size: 0.75rem; font-weight: 700; color: #145B6B; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;">Deterministic Engine</span>
           <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.55rem;">Rule-Based Triage</h4>
           <p style="color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.5; margin: 0;">
-            Procedure-specific rules score responses (Green / Amber / Red) with zero hallucination.
+            Triage is rule-based and clinician-defined (Green / Amber / Red).
           </p>
         </div>
 
@@ -1503,7 +1503,7 @@
         <div class="guardrail-content">
           <strong class="guardrail-title">Guardrail Guarantee:</strong>
           <p class="guardrail-text">
-            100% deterministic rule engine. No AI hallucination. Full clinical decisions remain with your licensed staff.
+            Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs. Full clinical decisions remain with your licensed staff.
           </p>
         </div>
         <div class="guardrail-shield-badge">
@@ -1569,10 +1569,10 @@
                 <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">Earlier SSI flags • Exception-focused triage</td>
               </tr>
               <tr style="border-bottom: 1px solid var(--color-border);">
-                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Standards &amp; Privacy</td>
+                <td style="padding: 0.85rem 1rem; font-weight: 600; color: var(--color-text-primary);">Regulatory Standards &amp; Interoperability</td>
                 <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Manual call logs</td>
                 <td style="padding: 0.85rem 1rem; color: var(--color-text-secondary);">Proprietary ward gateway</td>
-                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 • DPDP-aligned • ABDM-ready (ABHA rollout)</td>
+                <td style="padding: 0.85rem 1rem; color: #065F46; font-weight: 700; background: rgba(20, 91, 107, 0.03);">HL7 FHIR R4 data model; ABDM integration and DPDP consent tooling in development; supports NABH documentation needs</td>
               </tr>
             </tbody>
           </table>
@@ -1687,8 +1687,8 @@
           <div class="security-icon-box">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h4>Deterministic Clinical Triage</h4>
-          <p>Rule-based triage (zero diagnostic hallucination). AI drafts SBAR notes; licensed surgeons approve all decisions.</p>
+          <h4>Rule-Based Clinical Triage</h4>
+          <p>Triage is rule-based and clinician-defined. AI only drafts SBAR notes, which the surgeon reviews and signs.</p>
         </div>
 
         <!-- Card 2: HL7 FHIR R4 Core Architecture -->
@@ -1714,8 +1714,8 @@
           <div class="security-icon-box">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
           </div>
-          <h4>NABH Audit Logs &amp; ABDM Ready</h4>
-          <p>Immutable timestamps on every check-in, alert, and sign-off; ABDM &amp; DPDP frameworks in active pipeline.</p>
+          <h4>Supports NABH Documentation &amp; ABDM Roadmap</h4>
+          <p>Immutable timestamps on every check-in, alert, and sign-off; ABDM &amp; DPDP Act 2023 alignment in active development.</p>
         </div>
       </div>
     </div>
@@ -1803,11 +1803,11 @@
         <!-- AEO Question 3 -->
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
-            <span>Is PattaCare aligned with the Indian DPDP Act and ABDM?</span>
+            <span>How does PattaCare approach India's DPDP Act and ABDM?</span>
             <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p><strong>PattaCare uses a DPDP-aligned architecture and an ABDM-ready HL7 FHIR R4 foundation (with ABHA ID auto-linking in active rollout).</strong> All patient recovery data is protected with AES-256 and TLS 1.3 encryption within dedicated Indian cloud tenants with immutable clinical audit trails.</p>
+            <p><strong>PattaCare is designed with India's DPDP Act 2023 and ABDM interoperability in mind. Our data model follows HL7 FHIR R4, and ABDM/ABHA integration and DPDP consent tooling are in active development.</strong> Data is protected in transit and at rest; ask us for our security summary.</p>
           </div>
         </div>
 
@@ -2111,7 +2111,7 @@
 
       <div class="footer-bottom">
         <div>
-          © 2026 PattaCare • A subsidiary of <a href="https://alphaesai.com/" target="_blank" rel="noopener noreferrer" style="color: #CBD5E1; text-decoration: underline;">AlphaEsAI Technologies</a>. All rights reserved. PattaCare functions strictly as a diagnostic routing, triage, and risk-prioritization tool. All medical diagnoses, therapeutic interventions, and clinical decisions remain under full clinician authority.
+          © 2026 PattaCare, a product of <a href="https://alphaesai.com/" target="_blank" rel="noopener noreferrer" style="color: #CBD5E1; text-decoration: underline;">AlphaesAI</a>. All rights reserved. PattaCare is a clinical triage and prioritization support tool. It is not a diagnostic device. All medical diagnoses, interventions and clinical decisions remain under full clinician authority.
         </div>
         <div style="display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
           <a href="https://alphaesai.com/" target="_blank" rel="noopener noreferrer" style="color: var(--color-teal-light); font-weight: 600; text-decoration: none;">Parent: AlphaEsAI Technologies ↗</a>
