@@ -502,32 +502,32 @@ section[id] {
   display: flex;
   align-items: center;
   flex-wrap: nowrap;
-  gap: 0.75rem; /* gap-3 */
+  gap: 0.35rem;
   list-style: none;
   background-color: rgba(0, 0, 0, 0.03);
-  padding: 0.25rem 0.45rem;
+  padding: 0.25rem 0.4rem;
   border-radius: var(--radius-pill);
   border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1380px) {
   .nav-menu {
-    gap: 1rem; /* lg:gap-4 */
+    gap: 0.85rem;
   }
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1480px) {
   .nav-menu {
-    gap: 1.25rem; /* xl:gap-5 */
+    gap: 1.25rem;
   }
 }
 
 .nav-link {
   color: var(--color-text-secondary);
   font-weight: 550;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   letter-spacing: -0.01em;
-  padding: 0.35rem 0.75rem;
+  padding: 0.32rem 0.55rem;
   border-radius: var(--radius-pill);
   transition: all var(--duration-fast) var(--ease-apple);
   white-space: nowrap;
@@ -550,10 +550,9 @@ section[id] {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.45rem;
   flex-shrink: 0;
-  margin-left: 1rem;
-  margin-right: 1rem; /* at least 1rem right margin to prevent clipping */
+  margin-left: 0.5rem;
 }
 
 /* Ghost Clinician Login Link */
@@ -656,29 +655,31 @@ section[id] {
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
 }
 
-/* Responsive Desktop Navigation Scaling (1024px to 1279px) */
-@media (max-width: 1279px) and (min-width: 1024px) {
+/* Responsive Desktop Navigation Scaling (1024px to 1360px) */
+@media (max-width: 1360px) and (min-width: 1024px) {
   .brand-logo-img {
     width: 30px;
     height: 30px;
   }
   .brand-name {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
+  }
+  .brand-tagline {
+    display: none;
   }
   .nav-menu {
-    gap: 0.45rem;
+    gap: 0.25rem;
     padding: 0.18rem 0.25rem;
   }
   .nav-link {
-    padding: 0.22rem 0.32rem;
-    font-size: 0.77rem;
+    padding: 0.25rem 0.45rem;
+    font-size: 0.78rem;
     white-space: nowrap;
   }
   .nav-actions {
-    gap: 0.3rem;
+    gap: 0.35rem;
     flex-shrink: 0;
-    margin-left: 0.3rem;
-    margin-right: 1rem;
+    margin-left: 0.35rem;
   }
   .nav-ghost-login {
     padding: 0.25rem 0.35rem;
@@ -694,8 +695,8 @@ section[id] {
     font-size: 0.77rem;
   }
   .nav-actions .btn-sm {
-    padding: 0.32rem 0.65rem;
-    font-size: 0.77rem;
+    padding: 0.38rem 0.7rem;
+    font-size: 0.78rem;
   }
 }
 
@@ -2978,7 +2979,8 @@ input[type="range"]::-moz-range-thumb {
   }
 
   .nav-actions .nav-ghost-login,
-  .nav-actions .btn-start-pilot,
+  .nav-actions .header-demo-cta,
+  .nav-actions .header-pilot-cta,
   .nav-actions .nav-login-btn {
     display: none !important;
   }
@@ -4798,5 +4800,39 @@ html, body {
     font-size: 0.68rem;
     padding: 0.32rem 0.75rem;
     letter-spacing: 0.04em;
+  }
+}
+
+/* Mobile Sticky Bottom CTA Bar */
+.mobile-sticky-cta-bar {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .mobile-sticky-cta-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 950;
+    background: #FFFFFF;
+    border-top: 1px solid var(--color-border);
+    padding: 0.6rem 0.75rem;
+    box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+  }
+
+  .mobile-sticky-cta-bar .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    padding: 0.6rem 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  body {
+    padding-bottom: 64px;
   }
 }
