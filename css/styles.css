@@ -2495,6 +2495,7 @@ section[id] {
   margin-bottom: 1.4rem;
 }
 
+.security-card h3,
 .security-card h4 {
   font-size: 1.2rem;
   margin-bottom: 0.65rem;
@@ -4750,7 +4751,8 @@ html, body {
   color: #F8FAFC;
 }
 
-.security-dark-anchor .security-card h4 {
+.security-dark-anchor .security-card h3,
+.security-card h4 {
   color: #FFFFFF;
 }
 
