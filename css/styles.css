@@ -827,7 +827,7 @@ section[id] {
   gap: 0.5rem;
 }
 
-.hero-whitepaper-btn {
+.hero-video-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -845,7 +845,7 @@ section[id] {
   cursor: pointer;
 }
 
-.hero-whitepaper-btn:hover {
+.hero-video-btn:hover {
   background-color: #F8FAFC;
   border-color: #94A3B8;
   color: #0F172A;
@@ -1460,180 +1460,6 @@ section[id] {
 .cockpit-demo-link:hover {
   color: #7DD3FC;
   text-decoration: underline;
-}
-
-/* Clinical Whitepaper Modal */
-.whitepaper-modal-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-}
-
-.whitepaper-modal-overlay.active {
-  display: flex;
-  animation: fadeIn 0.2s ease forwards;
-}
-
-.whitepaper-modal-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(15, 23, 42, 0.65);
-  backdrop-filter: blur(4px);
-}
-
-.whitepaper-modal-card {
-  position: relative;
-  z-index: 10000;
-  width: 100%;
-  max-width: 540px;
-  background: #FFFFFF;
-  border-radius: 20px;
-  box-shadow: 0 25px 60px -15px rgba(15, 23, 42, 0.35);
-  padding: 2.25rem 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  animation: modalSlideUp 0.25s var(--ease-apple) forwards;
-}
-
-@keyframes modalSlideUp {
-  from { opacity: 0; transform: translateY(16px) scale(0.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-.whitepaper-modal-close {
-  position: absolute;
-  top: 1.15rem;
-  right: 1.15rem;
-  background: #F1F5F9;
-  border: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  font-size: 1.35rem;
-  line-height: 1;
-  color: #64748B;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.2s ease;
-}
-
-.whitepaper-modal-close:hover {
-  background: #E2E8F0;
-  color: #0F172A;
-}
-
-.whitepaper-modal-header {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.whitepaper-modal-heading {
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: #0F172A;
-  line-height: 1.25;
-  margin: 0;
-}
-
-.whitepaper-modal-sub {
-  font-size: 0.85rem;
-  color: #64748B;
-  line-height: 1.5;
-  margin: 0;
-}
-
-.whitepaper-highlights {
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.w-highlight-item {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: #334155;
-  line-height: 1.35;
-}
-
-.whitepaper-download-form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
-
-.form-row-dual {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-}
-
-.form-group-sm {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.form-group-sm label {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #334155;
-}
-
-.form-input-sm {
-  padding: 0.6rem 0.8rem;
-  border: 1px solid #CBD5E1;
-  border-radius: 8px;
-  font-size: 0.85rem;
-  color: #0F172A;
-  outline: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.form-input-sm:focus {
-  border-color: var(--brand-teal-600);
-  box-shadow: 0 0 0 3px rgba(27, 106, 125, 0.15);
-}
-
-.whitepaper-submit-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  margin-top: 0.35rem;
-}
-
-.whitepaper-success-msg {
-  text-align: center;
-  padding: 1.5rem 0.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.wp-success-icon {
-  width: 48px;
-  height: 48px;
-  background: #DCFCE7;
-  color: #166534;
-  border-radius: 50%;
-  font-size: 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: bold;
 }
 
 /* --------------------------------------------------------------------------
@@ -3270,10 +3096,6 @@ input[type="range"]::-moz-range-thumb {
     grid-template-columns: 1fr;
   }
 
-  .whitepaper-modal-card {
-    padding: 1.5rem 1.25rem;
-  }
-
   .hero-trust-badges {
     flex-direction: column;
     align-items: flex-start;
@@ -4207,51 +4029,6 @@ input[type="range"]::-moz-range-thumb {
   top: 0;
   color: var(--color-teal);
   font-weight: 800;
-}
-
-.vertical-metrics-strip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
-  margin-top: 1.75rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--color-border);
-}
-
-@media (max-width: 800px) {
-  .vertical-metrics-strip {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.vertical-metric-box {
-  background: #F8FAFC;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 1rem;
-  text-align: center;
-  transition: all 0.2s var(--ease-apple);
-}
-
-.vertical-metric-box:hover {
-  background: #FFFFFF;
-  border-color: var(--color-teal);
-  box-shadow: 0 4px 12px rgba(27, 106, 125, 0.08);
-}
-
-.vertical-metric-num {
-  display: block;
-  font-size: 1.45rem;
-  font-weight: 800;
-  color: var(--color-teal);
-  line-height: 1.2;
-}
-
-.vertical-metric-txt {
-  font-size: 0.76rem;
-  color: var(--color-text-secondary);
-  font-weight: 600;
-  margin-top: 0.25rem;
 }
 
 /* 2. Chronic Disease Grid */

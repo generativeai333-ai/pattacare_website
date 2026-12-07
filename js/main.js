@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initVideoPlayer();
   initHeroInteractive();
   initHeroSimulator();
-  initWhitepaperModal();
   initDeviceDrawer();
   initRpmTabs();
   initDeviceFilters();
@@ -566,19 +565,19 @@ function initHeroSimulator() {
   const scenarios = [
     {
       tag: 'SURGICAL POST-OP RECOVERY • CLINICAL USE CASE',
-      status: 'FHIR R4 LIVE'
+      status: 'AVAILABLE TODAY'
     },
     {
       tag: 'TRANSITIONAL CARE MANAGEMENT • CLINICAL USE CASE',
-      status: 'WHATSAPP ACTIVE'
+      status: 'AVAILABLE TODAY'
     },
     {
       tag: 'HOSPITAL@HOME VIRTUAL WARD • CLINICAL USE CASE',
-      status: 'CELLULAR LIVE'
+      status: 'AVAILABLE ON REQUEST'
     },
     {
       tag: 'CHRONIC DISEASE TITRATION • CLINICAL USE CASE',
-      status: 'TELEMETRY SYNCED'
+      status: 'AVAILABLE ON REQUEST'
     }
   ];
 
@@ -690,64 +689,7 @@ function initHeroSimulator() {
   startAutoRotate();
 }
 
-/* 7. Clinical Whitepaper Modal Handler */
-function initWhitepaperModal() {
-  const openBtn = document.getElementById('open-whitepaper-btn');
-  const modal = document.getElementById('whitepaper-modal');
-  const closeBtn = document.getElementById('close-whitepaper-btn');
-  const backdrop = document.getElementById('whitepaper-modal-backdrop');
-  const form = document.getElementById('whitepaper-form');
-  const successMsg = document.getElementById('whitepaper-success');
-  const proceedBtn = document.getElementById('wp-proceed-demo');
-
-  if (!modal) return;
-
-  const openModal = (e) => {
-    if (e) e.preventDefault();
-    modal.classList.add('active');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  };
-
-  const closeModal = () => {
-    modal.classList.remove('active');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-  };
-
-  if (openBtn) openBtn.addEventListener('click', openModal);
-  if (closeBtn) closeBtn.addEventListener('click', closeModal);
-  if (backdrop) backdrop.addEventListener('click', closeModal);
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal.classList.contains('active')) {
-      closeModal();
-    }
-  });
-
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const submitBtn = form.querySelector('button[type="submit"]');
-      if (submitBtn) {
-        submitBtn.innerHTML = '<span>Authorizing Download...</span>';
-        submitBtn.disabled = true;
-      }
-      setTimeout(() => {
-        form.style.display = 'none';
-        if (successMsg) successMsg.style.display = 'flex';
-      }, 600);
-    });
-  }
-
-  if (proceedBtn) {
-    proceedBtn.addEventListener('click', () => {
-      closeModal();
-    });
-  }
-}
-
-/* 8. Connected Medical Devices — Side-Drawer Specs Handler */
+/* 7. Connected Medical Devices — Side-Drawer Specs Handler */
 function initDeviceDrawer() {
   const overlay = document.getElementById('device-drawer-overlay');
   const backdrop = document.getElementById('device-drawer-backdrop');
