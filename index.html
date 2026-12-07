@@ -295,13 +295,13 @@
 <body>
 
   <!-- Skip to Main Content Link for WCAG 2.1 AA Compliance -->
-  <a href="#hero" class="skip-to-content" style="position: absolute; left: -9999px; z-index: 9999; padding: 0.5rem 1rem; background: var(--color-teal); color: #fff;">Skip to main content</a>
+  <a href="#main-content" class="skip-to-content" style="position: absolute; left: -9999px; z-index: 9999; padding: 0.5rem 1rem; background: var(--color-teal); color: #fff;">Skip to main content</a>
 
   <!-- Top Announcement Strip (Dismissible, Session-Saved) -->
   <aside class="announcement-strip" id="top-announcement-strip" aria-label="Announcement" style="background: #E8F8F1; border-bottom: 1px solid #A7F3D0; padding: 0.5rem 0; font-size: 0.84rem; color: #065F46;">
     <div class="container strip-container" style="display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
       <div class="strip-content" style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap;">
-        <span class="strip-badge" style="background: #25D366; color: #FFF; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.72rem; text-transform: uppercase;">Hospital Networks</span>
+        <span class="strip-badge" style="background: #047857; color: #FFF; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.72rem; text-transform: uppercase;">Hospital Networks</span>
         <span class="strip-text"><strong>Purpose-Built for Surgical Departments</strong> • Built on HL7 FHIR R4 Standard</span>
         <a href="#pilot" class="strip-link" id="strip-pilot-link" style="color: #047857; font-weight: 700; text-decoration: underline; margin-left: 0.35rem;">Apply for 30-day pilot &rarr;</a>
       </div>
@@ -319,7 +319,7 @@
     <div class="container nav-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
       <!-- Brand Wordmark (Not a Heading) -->
       <div class="brand-lockup-wrapper">
-        <a href="/" class="brand-logo" aria-label="PattaCare Home" style="text-decoration: none; display: flex; align-items: center; gap: 0.65rem;">
+        <a href="/" class="brand-logo" style="text-decoration: none; display: flex; align-items: center; gap: 0.65rem;">
           <div class="brand-logo-icon">
             <picture>
               <source srcset="assets/images/patta-care-logo.avif" type="image/avif">
@@ -369,6 +369,7 @@
     </div>
   </header>
 
+  <main id="main-content">
   <!-- 1. Hero Section: Enterprise Hospital B2B Post-Op Recovery -->
   <section class="hero-section" id="hero">
     <div class="container hero-container-grid">
@@ -1439,7 +1440,7 @@
             <div>
               <div style="display: flex; align-items: center; gap: 0.5rem;">
                 <strong style="color: #065F46; font-size: 0.95rem;">Prefer Direct WhatsApp Discussion?</strong>
-                <span style="font-size: 0.72rem; background: #25D366; color: #FFF; padding: 0.1rem 0.45rem; border-radius: 4px; font-weight: 700;">Chat Live ↗</span>
+                <span style="font-size: 0.72rem; background: #047857; color: #FFF; padding: 0.1rem 0.45rem; border-radius: 4px; font-weight: 700;">Chat Live ↗</span>
               </div>
               <p style="margin: 0; font-size: 0.85rem; color: #047857;">Click to connect directly with our enterprise clinical team on WhatsApp.</p>
             </div>
@@ -2012,6 +2013,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- Global Footer -->
   <footer class="site-footer">
